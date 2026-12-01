@@ -74,5 +74,24 @@
     "status": "completed",
     "error": null,
     "queries_failed": []
+  },
+  {
+    "run_id": "9f38af7d-b43a-48de-9ab8-6155d570f266",
+    "started_at": "2026-12-01T17:23:15.912173Z",
+    "completed_at": "2026-12-01T17:23:48.081999Z",
+    "sources_queried": [
+      "openalex",
+      "semantic_scholar"
+    ],
+    "papers_fetched": 300,
+    "papers_filtered_out": 133,
+    "papers_new": 25,
+    "proposals_generated": 1,
+    "proposals_approved": 0,
+    "proposals_rejected": 0,
+    "triggered_by": "cron",
+    "status": "completed",
+    "error": null,
+    "queries_failed": []
   }
 ]

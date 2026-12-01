@@ -38,7 +38,7 @@
     "doi": "https://doi.org/10.1016/j.jik.2023.100332",
     "url": "https://openalex.org/W4320018725",
     "abstract": "This study uses text mining technology to construct an index of digital transformation and discusses the impact of digital transformation on enterprise innovation and its mechanisms from theoretical and empirical perspectives. It also analyzes whether digital transformation can significantly enhance enterprises’ value through innovation. The findings are presented as follows: first, digital transformation has a positive and significant impact on enterprise innovation, and this finding holds true when we conduct robustness testing and endogeneity processing. Second, the influence of digital transformation on enterprise innovation varies significantly according to enterprise size, ownership, and industry. Third, risk-taking plays an intermediary role between digital transformation and innovation. Fourth, the innovation incentive effect of digital transformation has a value enhancement function with a two-year lag, while it lacks a value enhancement function in the current year, following year, or next three years. In the modern era of innovation-driven and cross-border integration, this study deepens the theoretical understanding of innovation-driven and digital transformation. It also promotes the deeper integration of real and digital economies in practice.",
-    "cited_by_count": 313,
+    "cited_by_count": 391,
     "evidence_level": "cross_sectional",
     "keywords": [
       "China",
@@ -69,7 +69,7 @@
     "doi": "https://doi.org/10.1016/j.atech.2024.100459",
     "url": "https://openalex.org/W4394806030",
     "abstract": "The transition from traditional agriculture to Digital Agriculture involves various elements that make it challenging. Given the different contexts and particularities, this paper aims to identify and analyze the primary factors and barriers to adopting Digital Agriculture, to promote an understanding of this transition. By conducting a bibliometric assessment and analyzing case studies, the results show that the economic condition, availability of technological infrastructure, technical knowledge, age of farmers, type of organization, reliability of technology, and concerns about security and privacy are important elements in adopting Digital Agriculture. The study also reveals a limitation linked to the data sources used in their preparation by analyzing the case studies. This finding reveals the existence of a gap in the literature concerning the scarcity of indicators capable of measuring the adoption of digital agriculture while at the same time providing a perspective devoid of producer bias. Furthermore, by considering the insights provided by the identification and analysis of those factors and barriers, policymakers can tailor policies to address specific challenges and promote the widespread adoption of digital technologies in agriculture.",
-    "cited_by_count": 200,
+    "cited_by_count": 355,
     "evidence_level": "cross_sectional",
     "keywords": [
       "Agriculture",
@@ -100,7 +100,7 @@
     "doi": "https://doi.org/10.3389/fpsyg.2023.1129835",
     "url": "https://openalex.org/W4322630742",
     "abstract": "The rapid advances of science and technology have provided a large part of the world with all conceivable needs and comfort. However, this welfare comes with serious threats to the planet and many of its inhabitants. An enormous amount of scientific evidence points at global warming, mass destruction of bio-diversity, scarce resources, health risks, and pollution all over the world. These facts are generally acknowledged nowadays, not only by scientists, but also by the majority of politicians and citizens. Nevertheless, this understanding has caused insufficient changes in our decision making and behavior to preserve our natural resources and to prevent upcoming (natural) disasters. In the present study, we try to explain how systematic tendencies or distortions in human judgment and decision-making, known as \"cognitive biases,\" contribute to this situation. A large body of literature shows how cognitive biases affect the outcome of our deliberations. In natural and primordial situations, they may lead to quick, practical, and satisfying decisions, but these decisions may be poor and risky in a broad range of modern, complex, and long-term challenges, like climate change or pandemic prevention. We first briefly present the social-psychological characteristics that are inherent to (or typical for) most sustainability issues. These are: experiential vagueness, long-term effects, complexity and uncertainty, threat of the status quo, threat of social status, personal vs. community interest, and group pressure. For each of these characteristics, we describe how this relates to cognitive biases, from a neuro-evolutionary point of view, and how these evolved biases may affect sustainable choices or behaviors of people. Finally, based on this knowledge, we describe influence techniques (interventions, nudges, incentives) to mitigate or capitalize on these biases in order to foster more sustainable choices and behaviors.",
-    "cited_by_count": 143,
+    "cited_by_count": 230,
     "evidence_level": "cross_sectional",
     "keywords": [
       "Psychology",
@@ -255,7 +255,7 @@
     "doi": "https://doi.org/10.1080/23322039.2023.2239032",
     "url": "https://openalex.org/W4385283387",
     "abstract": "Modern finance theory assumes that the stock market is efficient, and stock prices reflect all available information. However, behavioral finance theory argues that stock prices can be influenced by psychological and emotional factors. This study aims to examine the impact of behavioral finance factors on investment decisions in the Saudi equity markets through the mediating variable of risk perception. An online questionnaire was distributed to 150 individual investors, out of which 134 were returned and ready for analysis. The data is analyzed using structural equation modeling (SEM). The results show that herding, disposition effect, and blue chip bias have a significant positive impact on risk perception. Overconfidence has a significant positive effect only on investment decision making, but not on risk perception. Risk perception is found to be significantly positively related to investment decision making. All four behavioral finance factors have a significant positive indirect effect on investment decision making through risk perception. This study is conducted in a particular cultural context, namely Saudi Arabia, and may not be generalizable to other cultural contexts. Moreover, this study focused only on four behavioral finance factors, and there may be other factors that could impact risk perception and investment decision making. The results highlight the importance of considering an individual’s perception of risk when making investment decisions, as it can significantly impact their willingness to take risks and ultimately affect the performance of their investment portfolio. The results suggest the need for investors to consider their behavioral biases and for advisors and policymakers to develop strategies to mitigate their impact.",
-    "cited_by_count": 167,
+    "cited_by_count": 437,
     "evidence_level": "cross_sectional",
     "keywords": [
       "Overconfidence effect",
@@ -363,7 +363,7 @@
     "doi": "https://doi.org/10.1016/j.inffus.2023.101805",
     "url": "https://openalex.org/W4366262984",
     "abstract": "Artificial intelligence (AI) is currently being utilized in a wide range of sophisticated applications, but the outcomes of many AI models are challenging to comprehend and trust due to their black-box nature. Usually, it is essential to understand the reasoning behind an AI model’s decision-making. Thus, the need for eXplainable AI (XAI) methods for improving trust in AI models has arisen. XAI has become a popular research subject within the AI field in recent years. Existing survey papers have tackled the concepts of XAI, its general terms, and post-hoc explainability methods but there have not been any reviews that have looked at the assessment methods, available tools, XAI datasets, and other related aspects. Therefore, in this comprehensive study, we provide readers with an overview of the current research and trends in this rapidly emerging area with a case study example. The study starts by explaining the background of XAI, common definitions, and summarizing recently proposed techniques in XAI for supervised machine learning. The review divides XAI techniques into four axes using a hierarchical categorization system: (i) data explainability, (ii) model explainability, (iii) post-hoc explainability, and (iv) assessment of explanations. We also introduce available evaluation metrics as well as open-source packages and datasets with future research directions. Then, the significance of explainability in terms of legal demands, user viewpoints, and application orientation is outlined, termed as XAI concerns. This paper advocates for tailoring explanation content to specific user types. An examination of XAI techniques and evaluation was conducted by looking at 410 critical articles, published between January 2016 and October 2022, in reputed journals and using a wide range of research databases as a source of information. The article is aimed at XAI researchers who are interested in making their AI models more trustworthy, as well as towards researchers from oth",
-    "cited_by_count": 1763,
+    "cited_by_count": 2723,
     "evidence_level": "cross_sectional",
     "keywords": [
       "Trustworthiness",
@@ -392,7 +392,7 @@
     "doi": "https://doi.org/10.1146/annurev-orgpsych-110721-040030",
     "url": "https://openalex.org/W4389121120",
     "abstract": "Despite recognition of the harmful effects of common method bias (CMB), its causes, consequences, and remedies are still not well understood. Therefore, the purpose of this article is to review our current knowledge of CMB and provide recommendations on how to control it. We organize our review into five main sections. First, we explain the harmful effects of CMB (why it is bad). Second, we discuss the complexity caused by the fact that there are multiple sources of CMB, several of which are likely to be present in any study. Third, we present evidence that the conditions under which CMB is likely to occur are relatively widespread, and fourth, we explain why CMB is not easy to fix. Finally, we identify several avenues for future research.",
-    "cited_by_count": 1858,
+    "cited_by_count": 2765,
     "evidence_level": "cross_sectional",
     "keywords": [
       "Computer science",
@@ -472,7 +472,7 @@
     "doi": "https://doi.org/10.1002/jcpy.1356",
     "url": "https://openalex.org/W4367048645",
     "abstract": "Abstract This work offers a multidisciplinary perspective on the Metaverse, focusing on its potential implications for consumer behavior. We begin by proposing a conceptualization of the Metaverse as being uniquely defined by the convergence of five key elements—it is digitally mediated, spatial, immersive, shared, and operates in real‐time. We then discuss how these components might collectively alter our understanding of consumer behavior in three domains: consumer identity, social influence, and ownership. We conclude by outlining an agenda for future research to help broaden our understanding of the Metaversal marketplace and its impact on consumer behavior. This work serves as a starting point to characterize a shift that is unfolding in the marketplace and to consider, through a consumer behavior lens, the numerous changes it may bring.",
-    "cited_by_count": 403,
+    "cited_by_count": 538,
     "evidence_level": "cross_sectional",
     "keywords": [
       "Metaverse",
@@ -504,7 +504,7 @@
     "doi": "https://doi.org/10.51594/ijmer.v6i3.964",
     "url": "https://openalex.org/W4393278147",
     "abstract": "This paper explores the transformative potential of Artificial Intelligence (AI) in personalizing marketing strategies. It delves into the theoretical underpinnings of consumer engagement sand investigates how AI can be leveraged to develop targeted and relevant marketing experiences. AI can personalize messages based on consumer behavior and demographics, influencing the processing route and maximizing engagement. This theory explores the use of game mechanics to motivate and engage users. AI can personalize gamified marketing experiences, tailoring rewards and challenges to individual consumer preferences, driving deeper engagement. Algorithms can analyze vast amounts of customer data to predict individual preferences and behaviors. This allows for targeted advertising, product recommendations, and content that resonates with specific consumer segments. Natural Language Processing (NLP), AI-powered NLP tools analyze customer reviews, social media conversations, and other forms of unstructured data. This allows brands to understand customer sentiment and personalize communication styles for optimal engagement AI-powered chatbots and virtual assistants can provide personalized customer support and product recommendations in real-time, fostering a more interactive and engaging brand experience. Potential Benefits and Considerations Personalized marketing messages and experiences cater to individual needs and preferences, leading to higher satisfaction and loyalty. By tailoring content and offerings to specific consumer segments, brands can establish a more relevant and relatable image. Improved Conversion Rates, Personalized marketing campaigns can be highly targeted and effective, leading to increased conversions and sales. Balancing personalization with data privacy concerns is crucial. Transparency and user control over data collection practices are essential. AI algorithms can perpetuate biases present in training data. Ensuring fairness and inclusivity in AI-pow",
-    "cited_by_count": 248,
+    "cited_by_count": 434,
     "evidence_level": "cross_sectional",
     "keywords": [
       "Personalization",
@@ -534,7 +534,7 @@
     "doi": "https://doi.org/10.1002/mar.21927",
     "url": "https://openalex.org/W4387843112",
     "abstract": "Abstract This meta‐analytic review offers a comprehensive framework for studying social media influencers by integrating multiple theoretical perspectives and measures. It analyzes 250 effect sizes from 53 studies, highlighting the significance of credibility, trustworthiness, and perceived expertise of social media influencers in shaping attitudinal outcomes. Source Credibility Theory emerges as the most robust explanatory framework, while Parasocial Interaction Theory and Congruity Theory also play essential roles. For behavioral outcomes, Source Credibility Theory and Congruity Theory remain influential, with moderate effects observed for homophily and variables from the two‐step flow model. Methodological diversity, geographical context, platform context, product context, and influencer type contribute to variations in effect sizes. These findings provide insights into social media influencer influence dynamics and guide future research. Moreover, they contribute to theory development by shedding light on the mechanisms and conditions underlying social media influencer influence on consumer attitudes and behaviors.",
-    "cited_by_count": 266,
+    "cited_by_count": 436,
     "evidence_level": "cross_sectional",
     "keywords": [
       "Influencer marketing",
@@ -596,7 +596,7 @@
     "doi": "https://doi.org/10.61100/adman.v1i2.23",
     "url": "https://openalex.org/W4385788288",
     "abstract": "In this digital era, technological developments have significantly changed the business paradigm, especially in the e-commerce industry. E-commerce platforms have become one of the main media for many companies to sell their products and services online. However, the increasing number of competitors on e-commerce platforms requires companies to have an effective marketing strategy to increase sales conversion and gain a competitive advantage. The purpose of this research is to analyse and identify effective digital marketing strategies in increasing sales conversion on e-commerce platforms. The current research type is qualitative. Data collection techniques include listening and recording important information to conduct data analysis through data reduction, data display, and conclusion drawing. The study results show that in an effort to increase sales conversions on e-commerce platforms, digital marketing strategies play a crucial role. By combining various techniques and tactics, you can achieve successful results in increasing traffic, engagement, and ultimately, sales conversions on your e-commerce platform. Here are the core digital marketing strategies including SEO, content marketing, social media, paid advertising, user experience optimisation, customer reviews and testimonials, content personalisation, video usage, incentives, and car optimisation.",
-    "cited_by_count": 129,
+    "cited_by_count": 339,
     "evidence_level": "cross_sectional",
     "keywords": [
       "Competitor analysis",
@@ -626,7 +626,7 @@
     "doi": "https://doi.org/10.3390/su17094124",
     "url": "https://openalex.org/W4410039637",
     "abstract": "Generation Z is emerging as a powerful force in shaping global consumer behavior, particularly in the market of digital and technological products. This study examines how specific branding dimensions, such as online brand experience, engagement, image, trust, loyalty, awareness, behavioral intention, and brand knowledge, influence Gen Z’s purchase intention, emphasizing sustainable consumption. Sustainable consumption, in this context, refers to the preference for tech products that minimize the environmental impact through eco-friendly design, energy efficiency, and responsible sourcing. Using a quantitative approach, this cross-sectional research explores the effects of online brand experience, engagement, image, trust, loyalty, awareness, behavioral intention, and knowledge on purchasing newly launched technological products that align with sustainability. Data were collected from a Gen Z sample using a combination of convenience and systematic sampling, and multiple regression analysis identified the most significant predictors of purchase intention. The results indicate that online brand experience, brand image, brand trust, and brand loyalty play the most crucial roles, having a greater effects on Gen Z’s purchase intention, while brand awareness and knowledge also contribute. However, brand engagement and behavioral intention have weaker effects. These findings suggest that brands targeting Gen Z should prioritize building a strong, trustworthy, and engaging online presence while highlighting their sustainability efforts, and when Gen Z consumers have favorable digital interactions with a brand, perceive its image positively, trust it, and feel loyal to it, they are more likely to consider purchasing its sustainable offerings. This study enhances the understanding of Gen Z’s consumer behavior and offers insights for businesses seeking to foster sustainable consumption by highlighting the importance of developing marketing strategies that strengthen online br",
-    "cited_by_count": 136,
+    "cited_by_count": 318,
     "evidence_level": "cross_sectional",
     "keywords": [
       "Launched",
@@ -655,7 +655,7 @@
     "doi": "https://doi.org/10.1016/j.heliyon.2024.e29714",
     "url": "https://openalex.org/W4394844493",
     "abstract": "This comprehensive meta-analysis investigates the significant factors influencing consumer decision-making in e-commerce. Predominantly focusing on the parameters of trust, perceived risk, perceived security, and electronic word-of-mouth (e-WOM), this study provides insightful revelations on their integral roles in shaping e-commerce purchasing decisions. The findings demonstrate that trust, perceived risk, perceived security, and e-WOM significantly influence consumers' e-commerce purchasing decisions. Perceived Risk plays a substantial moderating role in the relationship between Trust and e-commerce purchasing decisions, amplifying the importance of managing and minimizing risk in online transactions to cultivate consumer trust. Contrastingly, the roles of Perceived Security and e-WOM do not hold the same moderating effect on the trust-purchasing decision nexus, underscoring the direct yet unmoderated influence these factors have on e-commerce purchasing behaviors. Furthermore, The research reveals no significant size effect difference among respondents from high-income and low-income countries or between general internet users and online shoppers concerning the impact of trust on e-commerce purchasing decisions. This intriguing finding suggests the universal importance of trust in the digital purchasing landscape, irrespective of socio-economic status or the degree of e-commerce engagement. This study thus sheds new light on the complexities of e-commerce decision-making processes. It offers valuable insights for businesses aiming to enhance consumer trust and engagement in the expanding digital marketplace.",
-    "cited_by_count": 133,
+    "cited_by_count": 487,
     "evidence_level": "meta_analysis",
     "keywords": [
       "Purchasing",
@@ -688,7 +688,7 @@
     "doi": "https://doi.org/10.1111/1748-8583.12524",
     "url": "https://openalex.org/W4383913712",
     "abstract": "Abstract ChatGPT and its variants that use generative artificial intelligence (AI) models have rapidly become a focal point in academic and media discussions about their potential benefits and drawbacks across various sectors of the economy, democracy, society, and environment. It remains unclear whether these technologies result in job displacement or creation, or if they merely shift human labour by generating new, potentially trivial or practically irrelevant, information and decisions. According to the CEO of ChatGPT, the potential impact of this new family of AI technology could be as big as “the printing press”, with significant implications for employment, stakeholder relationships, business models, and academic research, and its full consequences are largely undiscovered and uncertain. The introduction of more advanced and potent generative AI tools in the AI market, following the launch of ChatGPT, has ramped up the “AI arms race”, creating continuing uncertainty for workers, expanding their business applications, while heightening risks related to well‐being, bias, misinformation, context insensitivity, privacy issues, ethical dilemmas, and security. Given these developments, this perspectives editorial offers a collection of perspectives and research pathways to extend HRM scholarship in the realm of generative AI. In doing so, the discussion synthesizes the literature on AI and generative AI, connecting it to various aspects of HRM processes, practices, relationships, and outcomes, thereby contributing to shaping the future of HRM research.",
-    "cited_by_count": 908,
+    "cited_by_count": 1522,
     "evidence_level": "cross_sectional",
     "keywords": [
       "Generative grammar",
@@ -721,7 +721,7 @@
     "doi": "https://doi.org/10.1016/j.resconrec.2023.107001",
     "url": "https://openalex.org/W4366780296",
     "abstract": "In the past decade, use of the circular economy (CE) concept by scholars and practitioners has grown steadily. In a 2017 article, Kirchherr et al. found that the CE concept is interpreted and implemented in a variety of ways. While multiple interpretations of CE can enrich scholarly perspectives, differentiation and fragmentation can also impede consolidation of the concept. Some scholarship has discussed these trends in context-specific cases, but no large-scale, systematic study has analysed whether such consolidation has taken place across the field. This article fills this gap by analysing 221 recent CE definitions, making several notable findings. First, the concept has seen both consolidation and differentiation in the past five years. Second, definitional trends are emerging that potentially have more meaning for scholarship than for practice. Third, scholars increasingly recommend a fundamental systemic shift to enable CE, particularly within supply chains. Fourth, sustainable development is frequently considered the principal aim of CE, but questions linger about whether CE can mutually support environmental sustainability and economic development. Finally, recent studies argue that CE transition relies on a broad alliance of stakeholders, including producers, consumers, policymakers, and scholars. This study contributes an updated systematic analysis of CE definitions and conceptualizations that serves as an empirical snapshot of current scholarly thinking. It thereby provides a basis for further research on whether conceptual consolidation is needed and how it can be facilitated for practical purposes.",
-    "cited_by_count": 1321,
+    "cited_by_count": 2081,
     "evidence_level": "cross_sectional",
     "keywords": [
       "Consolidation (business)",
@@ -753,7 +753,7 @@
     "doi": "https://doi.org/10.1016/j.jbusres.2023.114344",
     "url": "https://openalex.org/W4387840021",
     "abstract": "Customer emotion in services has been extensively studied, but prior research has overlooked the dynamics of emotion over time. Our research addresses this gap by studying how emotional arousal varies throughout a service encounter. Drawing from the psychology literature, we identify certain features (or patterns) that characterize how arousal varies throughout a service encounter and predict how they may affect customer approach response (e.g., spending, unplanned purchases). We explore the effect of these features in field studies in two stores using a psychophysiological measure (electrodermal activity) to capture arousal over time. We find that (1) the highest arousal level reached during the encounter and (2) the skewness of the distribution of arousal levels (i.e., the frequency of lower arousal levels relative to higher ones) predict customer approach response. This paper opens new avenues for understanding customers from an emotional perspective, which can improve the customer experience in service encounters.",
-    "cited_by_count": 34,
+    "cited_by_count": 65,
     "evidence_level": "cross_sectional",
     "keywords": [
       "Arousal",
@@ -786,7 +786,7 @@
     "doi": "https://doi.org/10.1177/00222437231194319",
     "url": "https://openalex.org/W4385332269",
     "abstract": "What drives the liking of video advertisements? The authors analyzed neural signals during ad exposure from three functional magnetic resonance imaging (fMRI) data sets (113 participants from two countries watching 85 video ads) with automated meta-analytic decoding (Neurosynth). These brain-based measures of psychological processes—including perception and language (information processing), executive function and memory (cognitive functions), and social cognition and emotion (social-affective response)—predicted subsequent self-report ad liking, with emotion and memory being the earliest predictors after the first three seconds. Over the span of ad exposure, while the predictiveness of emotion peaked early and fell, that of social cognition had a peak-and-stable pattern, followed by a late peak of predictiveness in perception and executive function. At the aggregate level, neural signals—especially those associated with social-affective response—improved the prediction of out-of-sample ad liking compared with traditional anatomically based neuroimaging analysis and self-report liking. Finally, early-onset social-affective response predicted population ad liking in a behavioral replication. Overall, this study helps delineate the psychological mechanisms underlying ad processing and ad liking and proposes a novel neuroscience-based approach for generating psychological insights and improving out-of-sample predictions.",
-    "cited_by_count": 26,
+    "cited_by_count": 36,
     "evidence_level": "cohort_study",
     "keywords": [
       "Psychology",
@@ -816,7 +816,7 @@
     "doi": "https://doi.org/10.3389/fnins.2023.1125983",
     "url": "https://openalex.org/W4367678946",
     "abstract": "Introduction: Consumers' emotional responses are the prime target for marketing commercials. Facial expressions provide information about a person's emotional state and technological advances have enabled machines to automatically decode them. Method: With automatic facial coding we investigated the relationships between facial movements (i.e., action unit activity) and self-report of commercials advertisement emotion, advertisement and brand effects. Therefore, we recorded and analyzed the facial responses of 219 participants while they watched a broad array of video commercials. Results: Facial expressions significantly predicted self-report of emotion as well as advertisement and brand effects. Interestingly, facial expressions had incremental value beyond self-report of emotion in the prediction of advertisement and brand effects. Hence, automatic facial coding appears to be useful as a non-verbal quantification of advertisement effects beyond self-report. Discussion: This is the first study to measure a broad spectrum of automatically scored facial responses to video commercials. Automatic facial coding is a promising non-invasive and non-verbal method to measure emotional responses in marketing.",
-    "cited_by_count": 26,
+    "cited_by_count": 36,
     "evidence_level": "cohort_study",
     "keywords": [
       "Facial Action Coding System",
@@ -849,7 +849,7 @@
     "doi": "https://doi.org/10.1177/01461672231219378",
     "url": "https://openalex.org/W4391361139",
     "abstract": "In a preregistered ecological momentary intervention study, we alternately instructed participants to adopt an upward and downward comparison focus. In all, 349 participants reported 8,137 social comparison situations across 6 days and three comparison conditions (baseline, upward, downward). For each comparison, participants reported social comparison direction, motivation, effort intentions, and emotions in five daily reports and one daily end-of-day summary. As predicted, an upward comparison focus resulted in more self-improvement motivation (pushing) and more negative emotions, whereas days with a downward comparison focus resulted in decreased motivation (coasting) but more positive emotions (vs. baseline). However, at the end of the day, people experienced lower goal approach on upward but higher goal approach on downward comparison days. Hence, engaging in strategic upward comparison was motivating in the short term but resulted in surprisingly opposite effects at the end of the day. We offer possible explanations from cognitive and motivational perspectives.",
-    "cited_by_count": 24,
+    "cited_by_count": 48,
     "evidence_level": "cross_sectional",
     "keywords": [
       "Psychology",
@@ -878,7 +878,7 @@
     "doi": "https://doi.org/10.1145/3576840.3578332",
     "url": "https://openalex.org/W4327909690",
     "abstract": "As artificial intelligence (AI) assisted search and recommender systems have become ubiquitous in workplaces and everyday lives, understanding and accounting for fairness has gained increasing attention in the design and evaluation of such systems. While there is a growing body of computing research on measuring system fairness and biases associated with data and algorithms, the impact of human biases that go beyond traditional machine learning (ML) pipelines still remain understudied. In this Perspective Paper, we seek to develop a two-sided fairness framework that not only characterizes data and algorithmic biases, but also highlights the cognitive and perceptual biases that may exacerbate system biases and lead to unfair decisions. Within the framework, we also analyze the interactions between human and system biases in search and recommendation episodes. Built upon the two-sided framework, our research synthesizes intervention and intelligent nudging strategies applied in cognitive and algorithmic debiasing, and also proposes novel goals and measures for evaluating the performance of systems in addressing and proactively mitigating the risks associated with biases in data, algorithms, and bounded rationality. This paper uniquely integrates the insights regarding human biases and system biases into a cohesive framework and extends the concept of fairness from human-centered perspective. The extended fairness framework better reflects the challenges and opportunities in users’ interactions with search and recommender systems of varying modalities. Adopting the two-sided approach in information system design has the potential to enhancing both the effectiveness in online debiasing and the usefulness to boundedly rational users engaging in information-intensive decision-making.",
-    "cited_by_count": 16,
+    "cited_by_count": 28,
     "evidence_level": "cross_sectional",
     "keywords": [
       "Debiasing",
@@ -972,7 +972,7 @@
     "doi": "https://doi.org/10.1080/00913367.2024.2418109",
     "url": "https://openalex.org/W4405222748",
     "abstract": "Electroencephalography (EEG) is well suited to examine the effectiveness of television (TV) commercials because of its high temporal resolution. EEG metrics have been linked to market-level success of advertisements (ads) and to distinctive psychological processes relevant to ad testing research. However, evidence for reliability of these metrics is scarce. We assessed the reliability of six EEG metrics (alpha, beta, gamma, theta, alpha-asymmetry, intersubject correlation [ISC]) commonly used in advertising research in relation to sample size and repetitive ad viewing. We analyzed EEG data from 116 participants viewing 13 TV commercials that promoted various brands. For each metric, reliability was examined by computing the extent to which commercials scored similarly across independent samples of participants. We also assessed the reliability of the temporal pattern of peaks and troughs of each metric within a commercial. Results indicated that the reliability of EEG metrics differed markedly and ranged from poor (alpha-asymmetry) to good (alpha, beta) to excellent (ISC), while repeated viewings of ads improved reliability. Sample sizes between 30 and 40 were required for most metrics to reliably assess overall performance of an ad, whereas more participants were needed to reliably track the temporal pattern. Guidelines have been provided for the neuromarketing industry.",
-    "cited_by_count": 12,
+    "cited_by_count": 16,
     "evidence_level": "cross_sectional",
     "keywords": [
       "Reliability (semiconductor)",
@@ -1004,7 +1004,7 @@
     "doi": "https://doi.org/10.1287/mnsc.2022.00359",
     "url": "https://openalex.org/W4393518442",
     "abstract": "Using data from an online brokerage, we examine the role of investor logins in trading behavior. We find that a new reference point is created when an investor logs in and views the investor’s portfolio. We observe this as a disposition effect on returns since last login in addition to the traditional disposition effect on returns since purchase. Further, these reference points produce a strong interaction such that even a small loss since last login nullifies the positive effect of a gain since purchase. This interaction follows if investors select the higher, more aspirational price as a reference point. This paper was accepted by Yuval Rottenstreich, behavioral economics and decision analysis. Funding: This work was supported by the Economic and Social Research Council [Grants ES/K002201/1, ES/N018192/1, ES/P008976/1, and ES/V004867/1] and the Leverhulme Trust [Grant RP2012-V-022]. Supplemental Material: The online appendix and data files are available at https://doi.org/10.1287/mnsc.2022.00359 .",
-    "cited_by_count": 9,
+    "cited_by_count": 24,
     "evidence_level": "cohort_study",
     "keywords": [
       "Computer science",
@@ -1066,7 +1066,7 @@
     "doi": "https://doi.org/10.1080/15332667.2023.2234812",
     "url": "https://openalex.org/W4384069722",
     "abstract": "This paper aims to test a nomological network of the precursors (perceived price, price fairness, and service quality) and the multi-dimensional outcomes (economic satisfaction and non-economic satisfaction; behavioral and attitudinal loyalty) of micro-enterprise customers’ perception of value. Structural equation modeling was used to test a research model and two rival models from data collected from 381 micro-enterprise banking customers. The results show that, by charging fair prices, banks will increase not only micro-enterprises’ positive perceptions of price and service quality, but also their perceptions of value. Positive value perceptions result in greater economic and non-economic satisfaction. This then results in loyalty in both the attitudinal and behavioral senses. Economic satisfaction should first be attained before micro-enterprise customers will be non-economically satisfied and show attitudinal loyalty before behavioral loyalty.",
-    "cited_by_count": 8,
+    "cited_by_count": 15,
     "evidence_level": "cross_sectional",
     "keywords": [
       "Loyalty",
@@ -1130,7 +1130,7 @@
     "doi": "https://doi.org/10.2196/42131",
     "url": "https://openalex.org/W4322616538",
     "abstract": "BACKGROUND: Scientific researchers who wish to reuse health data pertaining to individuals can obtain consent through an opt-in procedure or opt-out procedure. The choice of procedure may have consequences for the consent rate and representativeness of the study sample and the quality of the research, but these consequences are not well known. OBJECTIVE: This review aimed to provide insight into the consequences for the consent rate and consent bias of the study sample of opt-in procedures versus opt-out procedures for the reuse of routinely recorded health data for scientific research purposes. METHODS: A systematic review was performed based on searches in PubMed, Embase, CINAHL, PsycINFO, Web of Science Core Collection, and the Cochrane Library. Two reviewers independently included studies based on predefined eligibility criteria and assessed whether the statistical methods used in the reviewed literature were appropriate for describing the differences between consenters and nonconsenters. Statistical pooling was conducted, and a description of the results was provided. RESULTS: A total of 15 studies were included in this meta-analysis. Of the 15 studies, 13 (87%) implemented an opt-in procedure, 1 (7%) implemented an opt-out procedure, and 1 (7%) implemented both the procedures. The average weighted consent rate was 84% (60,800/72,418 among the studies that used an opt-in procedure and 96.8% (2384/2463) in the single study that used an opt-out procedure. In the single study that described both procedures, the consent rate was 21% in the opt-in group and 95.6% in the opt-out group. Opt-in procedures resulted in more consent bias compared with opt-out procedures. In studies with an opt-in procedure, consenting individuals were more likely to be males, had a higher level of education, higher income, and higher socioeconomic status. CONCLUSIONS: Consent rates are generally lower when using an opt-in procedure compared with using an opt-out procedure. Furthermore, in",
-    "cited_by_count": 61,
+    "cited_by_count": 80,
     "evidence_level": "meta_analysis",
     "keywords": [
       "Opt-out",
@@ -1159,7 +1159,7 @@
     "doi": "https://doi.org/10.1016/j.techfore.2023.122889",
     "url": "https://openalex.org/W4387242282",
     "abstract": "The human face provides countless pieces of information, not least through the display of emotions, driving intensified research interest. Common research methods, such as self-reports, often neglect the subtlety of unconscious emotional responses or risk distortion due to subjective evaluations. Although emotions can occur unconsciously, they sometimes trigger the smallest physiological changes in terms of muscle movements in the face. Manually associating specific emotions with such subtle changes proves to be both time-consuming and intricate. Facereader software, a tool that evaluates video recordings to categorize facial expressions based on muscle movements, including basic emotions, receives more attention, with Noldus' FaceReader software being a prominent example. Nevertheless, a comprehensive pre-purchase guide detailing potential use cases and operational prerequisites is conspicuously lacking, and insights into processing generated data outputs remain confined. Addressing this gap, this paper contributes preliminarily to creating an overview of the use and handling of Noldus FaceReader in different research areas so far. Our findings illuminate pivotal factors for experimental scenario decision-making, offering valuable guidance for methodological considerations involving FaceReader. Consequently, a proposed pioneering guideline aims at standardizing FaceReader utilization, fostering accurate data management, and nuanced result interpretation.",
-    "cited_by_count": 37,
+    "cited_by_count": 51,
     "evidence_level": "cross_sectional",
     "keywords": [
       "Categorization",
@@ -1254,7 +1254,7 @@
     "doi": "https://doi.org/10.1017/bpp.2024.49",
     "url": "https://openalex.org/W4407083802",
     "abstract": "Abstract Dark patterns that manipulate consumer behaviour are now a pervasive feature of digital markets. Depending on the choice architecture utilised, they can affect the perception, behaviour and purchasing patterns of online consumers. Using a novel empirical design, we find strong evidence that individuals across all groups are susceptible to dark patterns, and only weak evidence that user susceptibility is materially affected by commonly used general proxies for consumer vulnerability (such as income, educational attainment or age). Our conclusions provide empirical support for broad restrictions on the use of dark patterns, such as those contained in the EU’s Digital Services Act, that protect all consumer groups. Our study also finds that added friction, in the form of required payment action following successful deployment of dark patterns, reduces their effectiveness. This insight highlights the instances in which dark patterns would be most effective – when no further action is required by the user. Consumer vulnerability is therefore more pronounced when dealing with online providers who store users’ payment details and can rely on a ‘single click’ to complete the purchase.",
-    "cited_by_count": 30,
+    "cited_by_count": 78,
     "evidence_level": "cross_sectional",
     "keywords": [
       "Purchasing",
@@ -1283,7 +1283,7 @@
     "doi": "https://doi.org/10.1007/s10603-023-09554-7",
     "url": "https://openalex.org/W4389751755",
     "abstract": "Abstract Commercial practices that exploit consumer behavioural biases (behavioural exploitation) are an increasingly prevalent issue in online choice architectures. EU policymakers have started to expressly regulate such practices. What remains unclear about this type of regulation is when an online choice architecture exploits biased consumers. What is the legal meaning and significance of exploitation in the digital environment? Even though the concept of exploitation is frequently used in scholarship concerning behavioural exploitation such as “dark patterns”, it is rarely defined. The concept’s normativity is mostly ignored, remains underdeveloped, and lacks solid foundations. This Article aims to close this gap by developing a theory of exploitation for (behavioural) consumer law in the EU that applies to online choice architectures and unfair commercial practices in general. The Article eschews welfare analysis and instead relies on the philosophical discourse on exploitation theory. Even though this discourse is mostly ignored by the literature, the Article submits that this analytical framework fits better with the existing goals and scheme of EU consumer law compared to an approach to legal analysis that is driven by promoting consumer welfare through market efficiency. Ultimately, the Article defends the autonomy theory of exploitation and contends that regulating behavioural exploitation in online choice architectures means regulating for autonomy.",
-    "cited_by_count": 26,
+    "cited_by_count": 81,
     "evidence_level": "cross_sectional",
     "keywords": [
       "Exploit",
@@ -1314,7 +1314,7 @@
     "doi": "https://doi.org/10.1145/3610067",
     "url": "https://openalex.org/W4387328606",
     "abstract": "AI systems are increasingly being used to support human decision making. It is important that AI advice is followed appropriately. However, according to existing literature, users typically under-rely or over-rely on AI systems, and this leads to sub-optimal team performance. In this context, we investigate the role of stated system accuracy by contrasting the lack of system information with the presence of system accuracy in a loan prediction task. We explore how the degree to which humans understand system accuracy influences their reliance on the AI system, by investigating numeracy levels and with the aid of analogies to explain system accuracy in a first of its kind between-subjects study (N=281). We found that explaining the stated accuracy of a system using analogies failed to help users rely on the AI systemappropriately (i.e., the tendency of users to rely on the system when the system is correct, or on themselves otherwise). To eliminate the impact of subjective attitudes towards analogy domains, we conducted a within-subjects study (N=248) where each participant worked on tasks with analogy-based explanations from different domains. Results from this second study confirmed that explaining stated accuracy of the system with analogies was not sufficient to facilitate appropriate reliance on the AI system in the context of loan prediction tasks, irrespective of individual user differences. Based on our findings from the two studies, we reason that the under-reliance on the AI system may be a result of users' overestimation of their own ability to solve the given task. Thus, although familiar analogies can be effective in improving the intelligibility of stated accuracy of the system, an improved understanding of system accuracy does not necessarily lead to improved system reliance and team performance.",
-    "cited_by_count": 40,
+    "cited_by_count": 74,
     "evidence_level": "cross_sectional",
     "keywords": [
       "Analogy",
@@ -1347,7 +1347,7 @@
     "doi": "https://doi.org/10.1016/j.cose.2023.103507",
     "url": "https://openalex.org/W4387107946",
     "abstract": "While cookie disclaimers on websites have been proposed to ensure that users make informed decisions regarding consenting to data collection via cookies, such informed consent is hindered by several factors. One of them is the presence of so-called dark patterns, that is, design elements that are used to lead users to accept more cookies than needed and more than they are aware of. The second factor is lack of transparency on behalf of the service providers with regards to what happens if the user does not consent to cookie usage even despite dark patterns nudging them to do so. The contributions of this paper are (1) evaluating the efficacy of several of these factors while measuring actual behaviour; (2) identifying users' attitude towards cookie disclaimers including how they decide which cookies to accept or reject; (3) assessing the behaviour of websites regarding storing non-necessary cookies despite user's consent. We show that different visual representation of the reject/accept option have a significant impact on users' decision. We also found that the labelling of the reject option has a significant impact. In addition, we confirm previous research regarding biasing text (which has no significant impact on users' decision). Our results on users' attitude towards cookie disclaimers indicate that for several user groups the design of the disclaimer only plays a secondary role when it comes to decision making. We furthermore show that even without user's explicit consent, the majority of websites we investigated still uses non-necessary cookies. We provide recommendations on how to improve the situation for different stakeholders, namely, for developers and policy makers.",
-    "cited_by_count": 32,
+    "cited_by_count": 54,
     "evidence_level": "cross_sectional",
     "keywords": [
       "Transparency (behavior)",
@@ -1376,7 +1376,7 @@
     "doi": "https://doi.org/10.1111/add.70085",
     "url": "https://openalex.org/W4409980251",
     "abstract": "BACKGROUND: Gambling research has highlighted various aspects of deceptive design. For example, land-based casinos are physically designed to encourage people to gamble there for longer. Similarly, various electronic gambling products, such as electronic gaming machines, exhibit \"structural characteristics\" that likely encourage people to continue using them. Here I argue that the deceptive design of online gambling platforms is an important yet relatively neglected topic, representing the digital equivalent of land-based gambling venue design. This topic's importance is underscored by online gambling's international growth. ARGUMENT: Online gambling platforms' deceptive design features can be categorized using three terms from the interdisciplinary field of behavioral science. \"Sludge\" refers to detrimental frictions, which feature for example in online gambling platforms' withdrawal processes. \"Dark patterns\" refers to deceptive user-interface design more broadly, which includes sludge-based features and other design features such as high suggested deposit/bet sizes. Finally, \"dark nudges\" refers to all of these as well as other aspects of deceptive design, such as presenting gambling as a fun activity. CONCLUSIONS: The complexity of online gambling platforms poses challenges for researchers, to understand what effects various design features have on behavior, and also for policymakers, to ensure fairer outcomes for people. Increased awareness and collaboration are needed from many stakeholders to better understand deceptive design features' behavioral impacts and to give them the appropriate regulatory attention in comparison to other determinants of harm.",
-    "cited_by_count": 24,
+    "cited_by_count": 42,
     "evidence_level": "cross_sectional",
     "keywords": [
       "Nudge theory",
@@ -1407,7 +1407,7 @@
     "doi": "https://doi.org/10.3390/su16135390",
     "url": "https://openalex.org/W4400039447",
     "abstract": "Sustainable development is growing in importance in today’s climate crisis. With the percentage of sales via digital channels increasing annually and consumers becoming aware of the environmental impact of their choices, a huge opportunity presents itself for promoting sustainable goods online if designers can find an effective way to raise awareness in consumers. Using a simulated e-commerce site (webshop), we investigated whether the presence or absence of sustainability labels displayed next to product images influenced users’ product selections. There was a significant association between the presentation of sustainability labels and the number of selected sustainable products. Overall, participants were familiar with sustainability labels and indicated willingness to pay ‘extra’ for sustainable products, while there was more variation in the way they felt that sustainability labels influenced their product choices. The findings highlight the complexities of factors influencing purchasing decisions and the need for more design-inspired research in this area. Whilst user interface design may be an effective means to influence sustainable product choices, design should also enable consumers to make informed product choices, while still providing a ‘fair’ e-commerce environment.",
-    "cited_by_count": 18,
+    "cited_by_count": 32,
     "evidence_level": "cross_sectional",
     "keywords": [
       "Environmentally friendly",
@@ -1440,7 +1440,7 @@
     "doi": "https://doi.org/10.3389/fpsyg.2022.1015921",
     "url": "https://openalex.org/W4315640857",
     "abstract": "Social exchange theory (SET) is one of the most influential theories in social sciences, which has implications across various fields. Despite its usefulness being a typical social transaction, there is a need to look at it from the lens of psychological transactions to further its evolution and to identify future directions. After generally reviewing 3,649 articles from the Social Science Citation Index and Scopus, a total of 46 articles were selected for final review using a comprehensive systematic review approach. We have highlighted the need for further research in psychological transactions, reciprocity principles, exchange relations, and the impact of various factors on the exchange process. Among other exchange rules (social, economic, and psychological) and transactions (social, economic, and psychological), this research provides an elevation platform for the less explored exchange rules in psychological transactions. Among other theories in the social sciences, social exchange theory is a theory that shadows many other theories under its umbrella.",
-    "cited_by_count": 624,
+    "cited_by_count": 1284,
     "evidence_level": "systematic_review",
     "keywords": [
       "Social exchange theory",
@@ -1471,7 +1471,7 @@
     "doi": "https://doi.org/10.1016/j.jbusres.2023.113838",
     "url": "https://openalex.org/W4328051263",
     "abstract": "Consumer research on conversational agents (CAs) has been growing. To illustrate and map out research in this field, we conducted a systematic literature review (SLR) of published work indexed in the Clarivate Web of Science and Elsevier Scopus databases. Four dominant topical areas were identified through bibliographic coupling. They are 1) consumers’ trust in CAs; 2) Natural Language Processing (NLP) in developing and designing CAs; 3) communication with CAs; 4) impact of CAs on value creation and the value of CAs for business. We leverage these findings to provide an updated synopsis of extant scientific work. Moreover, we draw a framework whereby we identify the: 1) drivers of and motivators for adoption and engagement with CAs; and 2) the outcomes of CA adoption for both users and organizations. Finally, we leverage the framework to develop an agenda for future research.",
-    "cited_by_count": 350,
+    "cited_by_count": 535,
     "evidence_level": "cross_sectional",
     "keywords": [
       "Scopus",
@@ -1501,7 +1501,7 @@
     "doi": "https://doi.org/10.1016/j.jbusres.2023.113708",
     "url": "https://openalex.org/W4318182822",
     "abstract": "This study analyzes the effect of the parasocial relationship on the audience’s intention to adopt the recommendations of micro, macro and mega-influencers, considering the number of followers, perceived popularity and opinion leadership. A sample of 140 Portuguese social media influencers (SMIs) was classified into micro, macro or mega-influencers. 577 valid responses to a questionnaire were analyzed using Andrew Hayes’ macro PROCESS for SPSS. The findings suggest that the indirect effect between the number of followers and the intention to adopt SMIs’ recommendations is mediated by the perceived popularity and opinion leadership, and are moderated by the parasocial relationship. Significant differences are found between micro, macro and mega-influencers in terms of credibility, attractiveness and established relationship. The categorization into micro, macro and mega-influencers is adapted to the context of a small country. This paper provides relevant information on the process of SMI selection.",
-    "cited_by_count": 301,
+    "cited_by_count": 493,
     "evidence_level": "cross_sectional",
     "keywords": [
       "Influencer marketing",
@@ -1561,7 +1561,7 @@
     "doi": "https://doi.org/10.1080/02650487.2023.2228117",
     "url": "https://openalex.org/W4382140871",
     "abstract": "Consumers, employees and society at large seems to expect more and more that brands take a stand on societal issues. This notion is known as brand activism. This paper explores recent academic research on this issue, to provide guidance for brand managers and other marketers. The concept is defined and delineated, and the impact of brand activism on consumers, employees, investors and (last not but not least) the cause itself is discussed. The paper introduces the Aligned Activism Model, which outlines the key role of alignment between brand, issue, and consumers. This model provides actionable insights for marketers who seek to engage in brand activism. Suggestions for future research are provided for academics who seek to advance knowledge on brand activism.",
-    "cited_by_count": 58,
+    "cited_by_count": 82,
     "evidence_level": "cross_sectional",
     "keywords": [
       "Social activism",
@@ -1593,7 +1593,7 @@
     "doi": "https://doi.org/10.3390/electronics12234792",
     "url": "https://openalex.org/W4389049807",
     "abstract": "Message Queue (MQ) services play a vital role in modern distributed systems as they enable asynchronous communication between services and facilitate the decoupling of various components of the system. Among the many MQ services available, Kafka, Apache Pulsar, Artemis, and RocketMQ are popular choices, each offering unique features and capabilities. As the adoption of MQ services continues to grow, choosing the appropriate service that can meet the requirements of the system has become increasingly challenging. Therefore, a comprehensive comparison of these services is crucial to determine the most suitable one for a specific use-case. This research paper presents a thorough evaluation of these MQ services based on critical metrics such as CPU utilization, memory usage, garbage collection, latency, and throughput. Based on our extensive review, no other research has delved into such a detailed evaluation, thereby establishing our work as a cornerstone in this field. The results of our study offer valuable insights into the strengths and limitations of each service. Our findings indicate that each message queue behaves differently inside the Java Virtual Machine (JVM). This work aims to assist developers and researchers in strategically deploying and optimizing MQ services based on specific system and use-case requirements. In addition to providing machine metrics, our results demonstrate the performance of each message queue under different load scenarios, making it a valuable resource for those seeking to ensure the effective functioning of their MQ services.",
-    "cited_by_count": 32,
+    "cited_by_count": 41,
     "evidence_level": "cross_sectional",
     "keywords": [
       "Computer science",
@@ -1622,7 +1622,7 @@
     "doi": "https://doi.org/10.1080/23311975.2023.2296686",
     "url": "https://openalex.org/W4391401330",
     "abstract": "AbstractThis meta-analytic review conceptualises and synthesises the study factors related to this phenomenon to effectively comprehend online purchasing intention. This study’s \"online purchase intention\" concerns consumers’ propensity or likelihood to purchase via online channels. This review develops a conceptual framework that clarifies the aspects influencing online purchase intention by analysing pertinent data. The variables under investigation encompass usefulness, ease of use, congruence, trust, security, e-WOM and many other demographics and contextual factors. The potential moderators were also identified, and the moderating effect is validated in the study variable as framed in the conceptual framework. This review contributes to the field by offering valuable insights into the determinants of online purchase intention, enabling marketers and researchers to devise effective strategies to optimise consumer behaviour in the online shopping domain.",
-    "cited_by_count": 30,
+    "cited_by_count": 103,
     "evidence_level": "cross_sectional",
     "keywords": [
       "Psychology",
@@ -1653,7 +1653,7 @@
     "doi": "https://doi.org/10.3389/fpsyg.2023.1087463",
     "url": "https://openalex.org/W4319321497",
     "abstract": "The influencing factors of internet fraud, including demographics, psychology, experience and knowledge of susceptibility, have been widely studied. Research on the psychological mechanism of the victimisation process of internet fraud is relatively scarce but suggests a new research perspective. To summarise and unify the research in this field, this study systematically searched and analysed articles on the psychological decision-making mechanism of online fraud victims. We found that (a) previous researchers consistently believed that the heuristic processing mode was correlated with susceptibility to online fraud and that the systematic processing mode was helpful to detect and identify fraud. From the overall review results, we do not reject this conclusion, but the verification and intrinsic explanation of this relationship need to be further strengthened. (b) Under the heuristic-systematic model (HSM), with the exception of the trait of suspicion, there is no consensus on whether psychological factors (e.g., personality) influence the likelihood of online fraud through the mediating effect of the selection of the two systems. Objective knowledge and experience in specific fields have been found to be able to achieve this path. Information on the influential variables of equipment and habits is emerging, but how they affect network victimisation through the heuristic processing system needs to be further clarified. (c) The measurement of variables is conducted through simulation experiments. There may be a gap between the likelihood of internet fraud victimisation in the simulation experiment and in the real world. (d) The defence strategies under the HSM are intentional explorations, such as content-based cue recognition technology and simulated scene training.",
-    "cited_by_count": 21,
+    "cited_by_count": 42,
     "evidence_level": "cross_sectional",
     "keywords": [
       "Psychology",
@@ -1684,7 +1684,7 @@
     "doi": "https://doi.org/10.1016/j.rtbm.2024.101111",
     "url": "https://openalex.org/W4392180716",
     "abstract": "Sustainability and Corporate Social Responsibility (CSR) are growing concerns among passengers and airlines. However, the communication of such actions by airline companies is underexplored. Accordingly, this study aims to analyze airlines' CSR and Environmental Sustainability Actions (ESA) communications' impact on customer loyalty, through a Relationship Marketing (RM) perspective. Following a text-mining approach, 6181 Facebook comments were collected. A word frequency matrix was created from the collected data and used as input for PLS-SEM to test raised hypotheses. Results suggest that communication based on ESA and CSR positively affects behavioral loyalty and commitment. RM moderated ESA's communication impact on customer loyalty but not on the relationship between CSR communication and loyalty. These findings suggest that communicating environmental efforts positively affects customer loyalty, providing airline managers with valuable insights that should be considered within communication strategies to enhance return and customer retention.",
-    "cited_by_count": 19,
+    "cited_by_count": 39,
     "evidence_level": "cross_sectional",
     "keywords": [
       "Sustainability",
@@ -1816,7 +1816,7 @@
     "doi": "https://doi.org/10.1186/s12889-023-15860-z",
     "url": "https://openalex.org/W4382501312",
     "abstract": "BACKGROUND: Trust is essential for healthy, reciprocal relationships; creating safe environments; engaging in transparent interactions; successfully negotiating power differentials; supporting equity and putting trauma informed approaches into practice. Less is known, however, about the ways that trust-building may be at the forefront of consideration during community capacity building efforts, what trust-building elements are perceived as essential for optimally engaging communities, and what practices might support these efforts. METHODS: The present study examines an evolving understanding of trust-building over the course of 3 years, from qualitative data derived during interviews with nine agency leads from a large and diverse urban community, who are spearheading community-based partnerships to create more trauma-informed communities and foster resiliency. RESULTS: Data reflected fourteen trust-building elements, captured by three themes: 1) Building relationships and engagement (e.g., behavioral practices such as meeting people \"where they are at\" and creating safe spaces), 2) Embodying core values of trustworthiness (e.g., traits such as being transparent and embodying benevolence), and 3) Sharing decision-making, championing autonomy, and addressing barriers to trust (e.g., collaborative practices such as creating a shared vision and goals and addressing systemic inequities). These trust-building elements are presented in the Community Circle of Trust-Building, which provides an accessible, visual format that can facilitate capacity building efforts within organizations and with the broader community; guide the selection of training opportunities that support healthy interpersonal relationships; and aid in the identification of relevant, supporting frameworks (e.g., health equity, trauma-informed practices, inclusive leadership models). CONCLUSIONS: Community engagement and trust are essential for overall health and well-being, increasing equitable access t",
-    "cited_by_count": 186,
+    "cited_by_count": 356,
     "evidence_level": "cross_sectional",
     "keywords": [
       "Public relations",
@@ -1912,7 +1912,7 @@
     "doi": "https://doi.org/10.18653/v1/2024.acl-long.92",
     "url": "https://openalex.org/W4402671853",
     "abstract": "Persuasive dialogue requires multi-turn following and planning abilities to achieve the goal of persuading users, which is still challenging even for state-of-the-art large language models (LLMs).Previous works focus on retrievalbased models or generative models in a specific domain due to a lack of data across multiple domains.In this paper, we leverage GPT-4 to create the first multi-domain persuasive dialogue dataset DailyPersuasion.Then we propose a general method named PersuGPT to learn a persuasion model based on LLMs through intent-to-strategy reasoning, which summarizes the intent of user's utterance and reasons next strategy to respond.Moreover, we design a simulation-based preference optimization, which utilizes a learned user model and our model to simulate next turns and estimate their rewards more accurately.Experimental results on two datasets indicate that our proposed method outperforms all baselines in terms of automatic evaluation metric Win-Rate and human evaluation.The code and data are available at https://persugpt.github.io.",
-    "cited_by_count": 9,
+    "cited_by_count": 72,
     "evidence_level": "cross_sectional",
     "keywords": [
       "Persuasion",
@@ -1965,7 +1965,7 @@
     "doi": "https://doi.org/10.1016/j.chb.2024.108386",
     "url": "https://openalex.org/W4401121063",
     "abstract": "This study explores the cognitive load and learning outcomes associated with using large language models (LLMs) versus traditional search engines for information gathering during learning. A total of 91 university students were randomly assigned to either use ChatGPT3.5 or Google to research the socio-scientific issue of nanoparticles in sunscreen to derive valid recommendations and justifications. The study aimed to investigate potential differences in cognitive load, as well as the quality and homogeneity of the students' recommendations and justifications. Results indicated that students using LLMs experienced significantly lower cognitive load. However, despite this reduction, these students demonstrated lower-quality reasoning and argumentation in their final recommendations compared to those who used traditional search engines. Further, the homogeneity of the recommendations and justifications did not differ significantly between the two groups, suggesting that LLMs did not restrict the diversity of students’ perspectives. These findings highlight the nuanced implications of digital tools on learning, suggesting that while LLMs can decrease the cognitive burden associated with information gathering during a learning task, they may not promote deeper engagement with content necessary for high-quality learning per se.",
-    "cited_by_count": 263,
+    "cited_by_count": 547,
     "evidence_level": "cross_sectional",
     "keywords": [
       "Argumentation theory",
@@ -1997,7 +1997,7 @@
     "doi": "https://doi.org/10.3389/fcomp.2025.1531976",
     "url": "https://openalex.org/W4410331522",
     "abstract": "Introduction The rapid advancement of intelligent chatbots has transformed human-AI interaction, offering novel opportunities to enhance user experience (UX) through psychological and design interventions. However, the mechanisms by which chatbot design features influence UX remain understudied, particularly regarding the roles of emotional and cognitive mediators. Methods This study employed a 2 × 2 within-subjects experimental design with 160 participants to investigate the effects of anthropomorphism (high vs. low) and perceived intelligence (high vs. low) in chatbot avatars on UX. Structural equation modeling (SEM) was utilized to analyze the mediating roles of perceived empathy and trust in this relationship. Results Direct effects of anthropomorphism and perceived intelligence on UX were nonsignificant. However, their combined influence was significantly mediated by perceived empathy and trust ( β = 0.48, * p * < 0.01). Specifically, highly anthropomorphic avatars correlated with elevated empathy ( β = 0.32) and trust ( β = 0.27), which in turn improved UX. Discussion These findings underscore the importance of emotional engagement over mere intelligence in designing effective chatbots. This research contributes unique insights into the complex mechanisms governing user interactions with intelligent chatbots, emphasizing the need for design strategies that prioritize emotional connections and cognitive ease.",
-    "cited_by_count": 74,
+    "cited_by_count": 130,
     "evidence_level": "cohort_study",
     "keywords": [
       "Empathy",
@@ -2029,7 +2029,7 @@
     "doi": "https://doi.org/10.1371/journal.pone.0328093",
     "url": "https://openalex.org/W4412170700",
     "abstract": "In today's digital landscape, visual content plays a crucial role in shaping consumer behavior. This study explores how visual electronic word-of-mouth (eWOM) on social media influences online purchase intention, applying the Stimulus-Organism-Response (SOR) framework. Using Partial Least Squares Structural Equation Modeling (PLS-SEM) to analyze data from 335 social media users, this study examines the effects of visual eWOM's quality, quantity, and credibility on consumer perceptions, attitudes, and ultimately their purchase intentions. Our findings reveal that the quality and credibility of visual eWOM significantly enhance perceived information usefulness and its adoption by consumers. Information quantity, however, primarily influences attitudes towards the information, but does not directly drive its adoption. Contrary to expectations, information usefulness alone cannot predict purchase intention. Instead, information adoption emerges as a key mediator, indicating that consumers must actively engage with and internalize visual content for it to impact their buying behavior. This underscores that the effectiveness of visual eWOM is not solely based on its characteristics but depends on consumers' active engagement and processing. These insights highlight the need for content that is not only visually appealing but also credible and engaging to facilitate information adoption and drive purchase intentions. This study enhances the understanding of visual eWOM's impact on online purchasing and provides valuable insights for marketers aiming to optimize digital engagement strategies.",
-    "cited_by_count": 39,
+    "cited_by_count": 99,
     "evidence_level": "cross_sectional",
     "keywords": [
       "Social media",
@@ -2118,7 +2118,7 @@
     "doi": "https://doi.org/10.3386/w31122",
     "url": "https://openalex.org/W4363624465",
     "abstract": "Newly-developed large language models (LLM)-because of how they are trained and designed -are implicit computational models of humans-a homo silicus. LLMs can be used like economists use homo economicus: they can be given endowments, information, preferences, and so on, and then their behavior can be explored in scenarios via simulation. Experiments using this approach, derived from Charness and Rabin (2002), Kahneman, LLMs could allow researchers to pilot studies via simulation first, searching for novel social science insights to test in the real world.",
-    "cited_by_count": 322,
+    "cited_by_count": 1026,
     "evidence_level": "cross_sectional",
     "keywords": [
       "Computer science",
@@ -2147,7 +2147,7 @@
     "doi": "https://doi.org/10.1002/mar.21982",
     "url": "https://openalex.org/W4391713857",
     "abstract": "Abstract Should consumer researchers employ silicon samples and artificially generated data based on large language models, such as GPT, to mimic human respondents' behavior? In this paper, we review recent research that has compared result patterns from silicon and human samples, finding that results vary considerably across different domains. Based on these results, we present specific recommendations for silicon sample use in consumer and marketing research. We argue that silicon samples hold particular promise in upstream parts of the research process such as qualitative pretesting and pilot studies, where researchers collect external information to safeguard follow‐up design choices. We also provide a critical assessment and recommendations for using silicon samples in main studies. Finally, we discuss ethical issues of silicon sample use and present future research avenues.",
-    "cited_by_count": 149,
+    "cited_by_count": 243,
     "evidence_level": "cross_sectional",
     "keywords": [
       "Sample (material)",
@@ -2176,7 +2176,7 @@
     "doi": "https://doi.org/10.1007/s10462-023-10540-1",
     "url": "https://openalex.org/W4382202712",
     "abstract": "Abstract The growing prevalence of interactions between humans and machines, coupled with the rapid development of intelligent and human-like features in technology, necessitates considering the potential implications that an increasingly inter-personal interaction style might have on human behavior. Particularly, since human–human interactions are fundamentally affected by politeness rules, several researchers are investigating if such social norms have some implications also within human–machine interactions. This paper reviews scientific works dealing with politeness issues within human–machine interactions by considering a variety of artificial intelligence systems, such as smart devices, robots, digital assistants, and self-driving cars. This paper aims to analyze scientific results to answer the questions of why technological devices should behave politely toward humans, but above all, why human beings should be polite toward a technological device. As a result of the analysis, this paper wants to outline future research directions for the design of more effective, socially competent, acceptable, and trustworthy intelligent systems.",
-    "cited_by_count": 105,
+    "cited_by_count": 162,
     "evidence_level": "cross_sectional",
     "keywords": [
       "Politeness",
@@ -2208,7 +2208,7 @@
     "doi": "https://doi.org/10.1002/mar.21953",
     "url": "https://openalex.org/W4390985299",
     "abstract": "Abstract Marketers use augmented reality (AR) to place virtual brand‐related information into a consumer's physical context. Grounded in the literature on AR, brand love, metaphor theory, and closeness as interpreted by the neural theory of language, the authors theorize that branded AR content can reduce the perceived physical, spatial distance between a consumer and a brand. This perceived closeness subsequently drives the closeness of the emotional relationship in the form of brand love. Two empirical studies validate this framework. Study 1 shows that using an AR app (vs. non‐AR) increases the perceived physical closeness of the brand, which in turn drives brand love (i.e., relationship closeness). Study 2 replicates this finding in a pre‐/post‐use design. Here, high levels of local presence (i.e., the extent to which consumers perceive a brand as actually being present in their physical environment) drive perceived physical closeness, which leads to brand love. We also find that AR's power to generate brand love increases when the consumer is already familiar with the brand. We discuss managerial implications for AR marketing today and in a metaverse future in which AR content might be prevalent in consumers' everyday perceptions of the real world.",
-    "cited_by_count": 91,
+    "cited_by_count": 133,
     "evidence_level": "cross_sectional",
     "keywords": [
       "Closeness",
@@ -2237,7 +2237,7 @@
     "doi": "https://doi.org/10.1111/bjop.12668",
     "url": "https://openalex.org/W4379966171",
     "abstract": "Systematic differences in the attitudes of men and women towards risk is well established. In this paper, we investigate the joint role of two prominent psychological characteristics in explaining this difference. Our starting point is that risk assessments can be thought of, in general terms, to combine beliefs about the probability of negative outcomes occurring with a subjective valuation of how painful that negative outcome would be. Exploiting large-scale panel data from the United Kingdom, we find that gender differences in financial optimism and financial loss aversion - the stronger psychological response to monetary losses than monetary gains - explain a substantial proportion of the parallel gender difference in willingness to take risks. This result prevails even after controlling for the Big Five personality traits, suggesting that the prominent psychological characteristics capture different aspects of behaviour than the Big Five.",
-    "cited_by_count": 84,
+    "cited_by_count": 135,
     "evidence_level": "cross_sectional",
     "keywords": [
       "Optimism",
@@ -2269,7 +2269,7 @@
     "doi": "https://doi.org/10.1016/j.jbusres.2023.114341",
     "url": "https://openalex.org/W4387721553",
     "abstract": "The debate about which communication strategies are most effective for inducing consumers to behave sustainably remains open, despite growing attention on more sustainable forms of fashion consumption. To further this understanding, we investigate the effectiveness of positive and negative message framing in promoting sustainable fashion consumption, where the beneficial versus detrimental environmental consequences of choosing second-hand clothing were highlighted. Across two experiments, positively framed messages were more effective than negatively framed ones in prompting consumers to engage in sustainable fashion consumption. Elevation was the anticipated emotion responsible for this effect, while consumers’ subjective beliefs about the ethicality of advertising messages promoting sustainable consumption served as a moderator. We discuss the theoretical and managerial implications of this research together with its limitations and directions for future research.",
-    "cited_by_count": 84,
+    "cited_by_count": 125,
     "evidence_level": "cross_sectional",
     "keywords": [
       "Framing (construction)",
@@ -2299,7 +2299,7 @@
     "doi": "https://doi.org/10.1287/msom.2022.1166",
     "url": "https://openalex.org/W4317885346",
     "abstract": "Problem definition: We study the adherence to the recommendations of a decision support system (DSS) for clearance markdowns at Zara, the Spanish fast fashion retailer. Our focus is on behavioral drivers of the decision to deviate from the recommendation, and the magnitude of the deviation when it occurs. Academic/practical relevance: A major obstacle in the implementation of prescriptive analytics is users’ lack of trust in the tool, which leads to status quo bias. Understanding the behavioral aspects of managers’ usage of these tools, as well as the specific biases that affect managers in revenue management contexts, is paramount for a successful rollout. Methodology: We use data collected by Zara during seven clearance sales campaigns to analyze the drivers of managers’ adherence to the DSS. Results: Adherence to the DSS’s recommendations was higher, and deviations were smaller, when the products were predicted to run out before the end of the campaign, consistent with the fact that inventory and sales were more salient to managers than revenue. When there was a higher number of prices to set, managers of Zara’s own stores were more likely to deviate from the DSS’s recommendations, whereas franchise managers did the opposite and showed a weak tendency to adhere more often instead. Two interventions aimed at shifting salience from inventory and sales to revenue helped increase adherence and overall revenue. Managerial implications: Our findings provide insights on how to increase voluntary adherence that can be used in any context in which a company wants an analytical tool to be adopted organically by its users. We also shed light on two common biases that can affect managers in a revenue management context, namely salience of inventory and sales, and cognitive workload. Supplemental Material: The e-companion is available at https://doi.org/10.1287/msom.2022.1166 .",
-    "cited_by_count": 69,
+    "cited_by_count": 85,
     "evidence_level": "cross_sectional",
     "keywords": [
       "Business",
@@ -2362,7 +2362,7 @@
     "doi": "https://doi.org/10.1177/00472875231171673",
     "url": "https://openalex.org/W4367180775",
     "abstract": "Prospect theory has been an essential theoretical foundation for behavioral economics, as recognized with the Nobel Prize in economic sciences in 2002. The growing interest in behavioral economics among tourism researchers necessitates a systematic assessment of prospect theory and its application in tourism research to critically examine the current status of tourism decision-making studies. This study therefore clarifies the theoretical background of prospect theory and analyzes 93 published studies to examine how prospect theory has performed in explaining tourism decision-making. The study also evaluates the application of prospect theory in tourism research and provides future research directions with respect to under-researched dimensions, reference points, dynamic decision-making processes, and the logical continuity and systemization of prospect theory.",
-    "cited_by_count": 67,
+    "cited_by_count": 89,
     "evidence_level": "cross_sectional",
     "keywords": [
       "Prospect theory",
@@ -2394,7 +2394,7 @@
     "doi": "https://doi.org/10.1007/s11747-024-01036-7",
     "url": "https://openalex.org/W4400885891",
     "abstract": "Abstract Tackling grand challenges and making sustainable development a reality through sustainable consumption crucially depends upon both companies’ activities as well as individuals’ consumption choices. In opinion polls, many consumers claim to favor sustainable products over conventional ones. However, a large gap remains between their stated purchasing intentions and actual decisions, posing a challenge for companies in predicting product demand and strategically managing their product portfolios. In this study, we develop a conceptual framework to demonstrate how companies can encourage sustainable consumption behavior among their customers by involving them in their corporate sustainability (CS) activities. We introduce psychological ownership as the underlying mechanism explaining how customer involvement in CS activities translates into changes in their consumption choices. We further argue that the link between customer involvement and psychological ownership depends on the type of a company’s CS—that is, whether CS is embedded in or peripheral to the company’s core business. The results from three experiments, including one field experiment conducted in collaboration with a fashion retailer and involving real customer purchase decisions, support our theorizing. The findings reveal the power of customer involvement as a marketing tool in promoting sustainable consumption.",
-    "cited_by_count": 62,
+    "cited_by_count": 88,
     "evidence_level": "cohort_study",
     "keywords": [
       "Business",
@@ -2423,7 +2423,7 @@
     "doi": "https://doi.org/10.1002/cb.2193",
     "url": "https://openalex.org/W4379055654",
     "abstract": "Abstract This paper aims to systematically analyze and synthesize the existing research published on mental accounting and purchase decision processes by conducting a systematic literature review. Specifically, the paper aims to answer the question: “What are the effects of mental accounting on purchase decision processes?” Therefore, it identified 110 papers which contribute to achieving the research objective and which were selected using the same data collection, data analysis, and quality standards. After reviewing the identified publications, the paper finds that the existing literature can be structured along four main themes impacting purchase decision‐making processes: (1) source of funds, (2) intended use of funds, (3) pricing, and (4) payments. The paper shows that for each of the four themes there are multiple mental accounting effects with an impact on for example willingness to pay, the experienced pain of paying or the ultimate purchase decision. Further, the paper identifies potential directions for future research in mental accounting, including the influence of product categories on mental accounting, flexibility in budget setting and its impact on mental accounting behavior, long‐term effects of mental budgeting on financial wealth, integration–segregation behavior in the context of pricing, the role of consumer characteristics on mental accounting behavior, and the impact of increased financial transparency through technology on mental accounting.",
-    "cited_by_count": 48,
+    "cited_by_count": 97,
     "evidence_level": "systematic_review",
     "keywords": [
       "Mental accounting",
@@ -2454,7 +2454,7 @@
     "doi": "https://doi.org/10.1257/jel.20211524",
     "url": "https://openalex.org/W4315607013",
     "abstract": "We review the recent literature on rational inattention, identify the main theoretical mechanisms, and explain how it helps us understand a variety of phenomena across fields of economics. The theory of rational inattention assumes that agents cannot process all available information, but they can choose which exact pieces of information to attend to. Several important results in economics have been built around imperfect information. Nowadays, many more forms of information than ever before are available due to new technologies, and yet we are able to digest little of it. Which form of imperfect information we possess and act upon is thus largely determined by which information we choose to pay attention to. These choices are driven by current economic conditions and imply behavior that features numerous empirically supported departures from standard models. Combining these insights about human limitations with the optimizing approach of neoclassical economics yields a new, generally applicable model. (JEL D83, D91, E71)",
-    "cited_by_count": 363,
+    "cited_by_count": 543,
     "evidence_level": "cross_sectional",
     "keywords": [
       "Psychology"
@@ -2512,7 +2512,7 @@
     "doi": "https://doi.org/10.1016/j.hcc.2024.100211",
     "url": "https://openalex.org/W4392353733",
     "abstract": "Large Language Models (LLMs), such as ChatGPT and Bard, have revolutionized natural language understanding and generation. They possess deep language comprehension, human-like text generation capabilities, contextual awareness, and robust problem-solving skills, making them invaluable in various domains (e.g., search engines, customer support, translation). In the meantime, LLMs have also gained traction in the security community, revealing security vulnerabilities and showcasing their potential in security-related tasks. This paper explores the intersection of LLMs with security and privacy. Specifically, we investigate how LLMs positively impact security and privacy, potential risks and threats associated with their use, and inherent vulnerabilities within LLMs. Through a comprehensive literature review, the paper categorizes the papers into “The Good” (beneficial LLM applications), “The Bad” (offensive applications), and “The Ugly” (vulnerabilities of LLMs and their defenses). We have some interesting findings. For example, LLMs have proven to enhance code security (code vulnerability detection) and data privacy (data confidentiality protection), outperforming traditional methods. However, they can also be harnessed for various attacks (particularly user-level attacks) due to their human-like reasoning abilities. We have identified areas that require further research efforts. For example, Research on model and parameter extraction attacks is limited and often theoretical, hindered by LLM parameter scale and confidentiality. Safe instruction tuning, a recent development, requires more exploration. We hope that our work can shed light on the LLMs’ potential to both bolster and jeopardize cybersecurity.",
-    "cited_by_count": 1083,
+    "cited_by_count": 2176,
     "evidence_level": "cross_sectional",
     "keywords": [
       "Internet privacy",
@@ -2570,7 +2570,7 @@
     "doi": "https://doi.org/10.1002/jcpy.1413",
     "url": "https://openalex.org/W4391815155",
     "abstract": "Abstract This article details the theoretical foundation of haptics in consumer research. We structure the review using a continuum from proximal touch‐based interactions to increasingly distal interactions through devices, imagery, or language use. We begin with a focus on product/object touch in marketing highlighting touch for haptic information, touch for haptic pleasure, and touch for nonhaptic functional reasons. We then elaborate on research considering work compensating for actual touch through various mechanisms including device‐mediated touch and imagery processing. Next, we examine interpersonal touch followed by a discussion on touch in sensory words and textual paralanguage. The authors note various avenues for future research in haptics with the aim to encourage research in consumer psychology and marketing.",
-    "cited_by_count": 54,
+    "cited_by_count": 81,
     "evidence_level": "cross_sectional",
     "keywords": [
       "Haptic technology",
@@ -2600,7 +2600,7 @@
     "doi": "https://doi.org/10.1126/sciadv.adn5290",
     "url": "https://openalex.org/W4400578758",
     "abstract": "Creativity is core to being human. Generative artificial intelligence (AI)-including powerful large language models (LLMs)-holds promise for humans to be more creative by offering new ideas, or less creative by anchoring on generative AI ideas. We study the causal impact of generative AI ideas on the production of short stories in an online experiment where some writers obtained story ideas from an LLM. We find that access to generative AI ideas causes stories to be evaluated as more creative, better written, and more enjoyable, especially among less creative writers. However, generative AI-enabled stories are more similar to each other than stories by humans alone. These results point to an increase in individual creativity at the risk of losing collective novelty. This dynamic resembles a social dilemma: With generative AI, writers are individually better off, but collectively a narrower scope of novel content is produced. Our results have implications for researchers, policy-makers, and practitioners interested in bolstering creativity.",
-    "cited_by_count": 976,
+    "cited_by_count": 1886,
     "evidence_level": "cohort_study",
     "keywords": [
       "Generative grammar",
@@ -2632,7 +2632,7 @@
     "doi": "https://doi.org/10.1016/j.patter.2025.101260",
     "url": "https://openalex.org/W4410202262",
     "abstract": "This review explores the role of prompt engineering in unleashing the capabilities of large language models (LLMs). Prompt engineering is the process of structuring inputs, and it has emerged as a crucial technique for maximizing the utility and accuracy of these models. Both foundational and advanced prompt engineering methodologies-including techniques such as self-consistency, chain of thought, and generated knowledge, which can significantly enhance the performance of models-are explored in this paper. Additionally, the prompt methods for vision language models (VLMs) are examined in detail. Prompt methods are evaluated with subjective and objective metrics, ensuring a robust analysis of their efficacy. Critical to this discussion is the role of prompt engineering in artificial intelligence (AI) security, particularly in terms of defending against adversarial attacks that exploit vulnerabilities in LLMs. Strategies for minimizing these risks and improving the robustness of models are thoroughly reviewed. Finally, we provide a perspective for future research and applications.",
-    "cited_by_count": 511,
+    "cited_by_count": 1305,
     "evidence_level": "cross_sectional",
     "keywords": [
       "Computer science",
@@ -2723,7 +2723,7 @@
     "doi": "https://doi.org/10.1007/s11846-025-00856-3",
     "url": "https://openalex.org/W4407896623",
     "abstract": "Abstract This study provides a comprehensive overview of greenwashing research in business and management, focusing on its conceptual and theoretical foundations. Through a systematic literature review of 97 peer-reviewed articles from Scopus and Web of Science, we use bibliometric analysis to map the evolution of greenwashing studies and network analysis and identify four thematic clusters: (1) symbolic management and CSR communication, (2) environmental regulations and institutional complexity, (3) performance and sustainable practices, and (4) marketing, perception, and trust. Additionally, we perform a full-text analysis to map the theoretical frameworks employed across these clusters, revealing the dominance of macro-level theories (e.g., legitimacy, institutional, and stakeholder theories) and their cross-level interactions with meso- and micro-level approaches. By developing a multi-level theoretical framework, we provide a structured approach to understanding greenwashing across different analytical layers. Then, focusing on the theories used to investigate greenwashing, we identify some avenues for future research. This study has practical implications for understanding how greenwashing affects corporate governance, financial performance, and stakeholder trust, providing insights for enhancing transparency and accountability in sustainable business practices.",
-    "cited_by_count": 84,
+    "cited_by_count": 182,
     "evidence_level": "cohort_study",
     "keywords": [
       "Greenwashing",
@@ -2756,7 +2756,7 @@
     "doi": "https://doi.org/10.1016/j.chbr.2026.101103",
     "url": "https://openalex.org/W4417448519",
     "abstract": "Generative AI tools are increasingly embedded in everyday work and learning, yet their fluency, opacity, and propensity to hallucinate mean that users must critically evaluate AI outputs rather than accept them at face value. The present research conceptualises critical thinking in AI use as a dispositional tendency to verify the source and content of AI-generated information, to understand how models work and where they fail, and to reflect on the broader implications of relying on AI. Across six studies ( N = 1341), we developed and validated the 13-item critical thinking in AI use scale and mapped its nomological network. Study 1 generated and content-validated scale items. Study 2 supported a three-factor structure (Verification, Motivation, and Reflection). Studies 3 and 4 confirmed the higher-order model, demonstrated strong factor loadings, internal consistency, sex invariance, convergent and discriminant evidence for validity, and showed that critical thinking in AI use was positively associated with openness, extraversion, positive trait affect, and frequency of AI use. Study 5 supported the scale's test-retest reliability. Lastly, Study 6 demonstrated criterion evidence of validity for the scale, with higher critical thinking in AI use scores predicting more frequent and diverse verification strategies, greater veracity judgement accuracy in a novel and naturalistic GPT-powered AI chatbot fact-checking task, and deeper reflection about responsible AI. The current work clarifies why and how people exercise oversight over generative AI outputs and provides a validated scale and ecologically grounded paradigm to support theory testing, cross-group, and longitudinal research on critical thinking in AI use.",
-    "cited_by_count": 22,
+    "cited_by_count": 61,
     "evidence_level": "cross_sectional",
     "keywords": [
       "Generative grammar",
@@ -2770,6 +2770,777 @@
     ],
     "related_theories": [],
     "fetched_at": "2026-11-01T07:31:08.889345Z",
+    "relevance_score": 0.0
+  },
+  "e07e89dc-8ffd-4153-baab-8ee8983b4e65": {
+    "paper_id": "e07e89dc-8ffd-4153-baab-8ee8983b4e65",
+    "source": "openalex",
+    "external_id": "https://openalex.org/W4391555989",
+    "title": "KTO: Model Alignment as Prospect Theoretic Optimization",
+    "authors": [
+      "Kawin Ethayarajh",
+      "Winnie Xu",
+      "Niklas Muennighoff",
+      "Dan Jurafsky",
+      "Douwe Kiela"
+    ],
+    "publication_year": 2024,
+    "journal": "International Conference on Machine Learning",
+    "doi": "https://doi.org/10.48550/arxiv.2402.01306",
+    "url": "https://openalex.org/W4391555989",
+    "abstract": "Kahneman & Tversky's $\\textit{prospect theory}$ tells us that humans perceive random variables in a biased but well-defined manner (1992); for example, humans are famously loss-averse. We show that objectives for aligning LLMs with human feedback implicitly incorporate many of these biases -- the success of these objectives (e.g., DPO) over cross-entropy minimization can partly be ascribed to them belonging to a family of loss functions that we call $\\textit{human-aware losses}$ (HALOs). However, the utility functions these methods attribute to humans still differ from those in the prospect theory literature. Using a Kahneman-Tversky model of human utility, we propose a HALO that directly maximizes the utility of generations instead of maximizing the log-likelihood of preferences, as current methods do. We call this approach KTO, and it matches or exceeds the performance of preference-based methods at scales from 1B to 30B, despite only learning from a binary signal of whether an output is desirable. More broadly, our work suggests that there is no one HALO that is universally superior; the best loss depends on the inductive biases most appropriate for a given setting, an oft-overlooked consideration.",
+    "cited_by_count": 1325,
+    "evidence_level": "cross_sectional",
+    "keywords": [
+      "Mathematical economics",
+      "Management science",
+      "Computer science",
+      "Economics"
+    ],
+    "related_theories": [],
+    "fetched_at": "2026-12-01T17:23:16.427850Z",
+    "relevance_score": 0.0
+  },
+  "640b98e4-3a9d-4ca1-93b1-f6e1683fe297": {
+    "paper_id": "640b98e4-3a9d-4ca1-93b1-f6e1683fe297",
+    "source": "openalex",
+    "external_id": "https://openalex.org/W4410192102",
+    "title": "INTEGRATING ARTIFICIAL INTELLIGENCE IN STRATEGIC BUSINESS DECISION-MAKING: A SYSTEMATIC REVIEW OF PREDICTIVE MODELS",
+    "authors": [
+      "Sanjai Vudugula",
+      "Sanath Kumar Chebrolu",
+      "Maniruzzaman Bhuiyan",
+      "Farhana Zaman Rozony"
+    ],
+    "publication_year": 2023,
+    "journal": null,
+    "doi": "https://doi.org/10.63125/s5skge53",
+    "url": "https://openalex.org/W4410192102",
+    "abstract": "Artificial Intelligence (AI) integration into strategic business decision-making has emerged as a transformative force, reshaping how organizations navigate complexity, uncertainty, and long-term planning. This systematic review critically examines the role of AI-driven predictive models in enhancing strategic decision-making accuracy, risk mitigation, responsiveness, and organizational alignment. By analyzing 105 peer-reviewed journal articles published between 2018 and 2023, the study provides a comprehensive synthesis of methodologies, applications, and emerging challenges surrounding the deployment of machine learning (ML) and deep learning (DL) techniques in strategic business analytics. The evidence demonstrates that predictive models—including Random Forest, Support Vector Machines (SVM), Gradient Boosting Machines (GBM), Convolutional Neural Networks (CNN), and Long Short-Term Memory (LSTM) networks—offer significant improvements in strategic forecasting across various domains such as customer behavior analysis, financial planning, supply chain optimization, market segmentation, and product innovation. The review reveals that AI tools empower organizations to transition from reactive to proactive decision-making by leveraging real-time and historical data to identify patterns, predict outcomes, and simulate strategic scenarios. These capabilities facilitate more informed, agile, and evidence-based decisions, ultimately enhancing organizational performance and competitive positioning. However, the review also identifies persistent barriers to AI adoption in strategic contexts, particularly the black box dilemma—where the opacity of complex models undermines trust, interpretability, and accountability. The findings underscore the importance of leadership engagement, ethical AI governance, explainability frameworks (e.g., SHAP, LIME), and integrated operating models to ensure that AI systems align with strategic objectives and generate actionable value. Overall",
+    "cited_by_count": 288,
+    "evidence_level": "systematic_review",
+    "keywords": [
+      "Management science",
+      "Computer science",
+      "Artificial intelligence",
+      "Engineering"
+    ],
+    "related_theories": [],
+    "fetched_at": "2026-12-01T17:23:16.428032Z",
+    "relevance_score": 0.0
+  },
+  "26f57885-8c2e-43f9-8094-5335264d7ddf": {
+    "paper_id": "26f57885-8c2e-43f9-8094-5335264d7ddf",
+    "source": "openalex",
+    "external_id": "https://openalex.org/W4317552966",
+    "title": "Large Language Models as Simulated Economic Agents: What Can We Learn from Homo Silicus?",
+    "authors": [
+      "John Joseph Horton",
+      "Apostolos Filippas",
+      "Benjamin S. Manning"
+    ],
+    "publication_year": 2023,
+    "journal": "RePEc: Research Papers in Economics",
+    "doi": "https://doi.org/10.48550/arxiv.2301.07543",
+    "url": "https://openalex.org/W4317552966",
+    "abstract": "We argue that newly-developed large language models (LLMs), because of how they are trained and designed, are implicit computational models of humans -- a Homo silicus. LLMs can be used like economists use Homo economicus: they can be given endowments, information, preferences, and so on, and then their behavior can be explored in scenarios via simulation. Experiments using this approach, derived from Charness and Rabin (2002), Kahneman et al. (1986), Samuelson and Zeckhauser (1988), Oprea (2024b), and Horton (2025), show qualitatively similar results to the original, and when they differ, it is often generative for future research. We discuss potential applications, conceptual issues, and why this approach can inform the study of humans.",
+    "cited_by_count": 213,
+    "evidence_level": "cross_sectional",
+    "keywords": [
+      "Homo economicus",
+      "Economics",
+      "Wage",
+      "Substitution (logic)",
+      "Ask price",
+      "Microeconomics",
+      "Computer science",
+      "Mathematical economics"
+    ],
+    "related_theories": [],
+    "fetched_at": "2026-12-01T17:23:18.220872Z",
+    "relevance_score": 0.0
+  },
+  "3558bc26-d2a6-4b54-9411-6fbf4872332d": {
+    "paper_id": "3558bc26-d2a6-4b54-9411-6fbf4872332d",
+    "source": "openalex",
+    "external_id": "https://openalex.org/W4321496776",
+    "title": "Investment Intention and Decision Making: A Systematic Literature Review and Future Research Agenda",
+    "authors": [
+      "Norhazimah Che Hassan",
+      "Aisyah Abdul-Rahman",
+      "Syajarul Imna Mohd Amin",
+      "Siti Ngayesah Ab Hamid"
+    ],
+    "publication_year": 2023,
+    "journal": "Sustainability",
+    "doi": "https://doi.org/10.3390/su15053949",
+    "url": "https://openalex.org/W4321496776",
+    "abstract": "The expansion of financial markets has enabled individuals to invest in a variety of securities and financial instruments. Consequently, behavioral finance has shed light on the characteristics and psychological processes that influence the investment intentions and decisions of investors. We performed a systematic review of the recent literature on the key elements that influence the behavioral intentions and investment decisions of individual investors. In combination with bibliometric and weight analysis, this review aims to propose a comprehensive approach to present quantitative and qualitative analyses of the rising elements influencing investors’ intentions and behaviors in financial investment products. Using the Preferred Reporting Items for Systematic Reviews and Meta-Analyses (PRISMA) statement, this work comprises a review of 28 articles published in Web of Science and Scopus databases between 2016 and 2021. The findings identify six underlying themes of investor behavior determined using content: (1) personal factors, (2) social factors, (3) market information, (4) firm-specific factors, (5) product-related factors, and (6) demography. The future research agenda is highlighted based on the Theories, Constructs, Contexts, and Methods framework. The findings provide insights for both theoretical and practical application for corporations, financial institutions, and policy makers in understanding investors’ behavior so as to strengthen the financial industry and economy.",
+    "cited_by_count": 181,
+    "evidence_level": "systematic_review",
+    "keywords": [
+      "Variety (cybernetics)",
+      "Scopus",
+      "Systematic review",
+      "Investment (military)",
+      "Financial statement",
+      "Product (mathematics)",
+      "Finance",
+      "Behavioral economics"
+    ],
+    "related_theories": [],
+    "fetched_at": "2026-12-01T17:23:18.220945Z",
+    "relevance_score": 0.0
+  },
+  "4b23eb15-a403-40c6-98ae-3620a06674e1": {
+    "paper_id": "4b23eb15-a403-40c6-98ae-3620a06674e1",
+    "source": "openalex",
+    "external_id": "https://openalex.org/W4417422257",
+    "title": "Search-R1: Training LLMs to Reason and Leverage Search Engines with Reinforcement Learning",
+    "authors": [
+      "Bowen Jin",
+      "Hansi Zeng",
+      "Zhenrui Yue",
+      "Jinsung Yoon",
+      "Sercan Ö. Arık"
+    ],
+    "publication_year": 2025,
+    "journal": "arXiv",
+    "doi": "https://doi.org/10.48550/arxiv.2503.09516",
+    "url": "https://openalex.org/W4417422257",
+    "abstract": "Efficiently acquiring external knowledge and up-to-date information is essential for effective reasoning and text generation in large language models (LLMs). Prompting advanced LLMs with reasoning capabilities to use search engines during inference is often suboptimal, as the LLM might not fully possess the capability on how to interact optimally with the search engine. This paper introduces Search-R1, an extension of reinforcement learning (RL) for reasoning frameworks where the LLM learns to autonomously generate (multiple) search queries during step-by-step reasoning with real-time retrieval. Search-R1 optimizes LLM reasoning trajectories with multi-turn search interactions, leveraging retrieved token masking for stable RL training and a simple outcome-based reward function. Experiments on seven question-answering datasets show that Search-R1 improves performance by 41% (Qwen2.5-7B) and 20% (Qwen2.5-3B) over various RAG baselines under the same setting. This paper further provides empirical insights into RL optimization methods, LLM choices, and response length dynamics in retrieval-augmented reasoning. The code and model checkpoints are available at https://github.com/PeterGriffinJin/Search-R1.",
+    "cited_by_count": 1996,
+    "evidence_level": "cross_sectional",
+    "keywords": [
+      "Leverage (statistics)",
+      "Computer science",
+      "Reinforcement learning",
+      "Inference",
+      "Artificial intelligence",
+      "Machine learning",
+      "Security token",
+      "Code (set theory)"
+    ],
+    "related_theories": [],
+    "fetched_at": "2026-12-01T17:23:20.854706Z",
+    "relevance_score": 0.0
+  },
+  "bbcea1b5-deda-46b8-a075-ecdf951ac8c4": {
+    "paper_id": "bbcea1b5-deda-46b8-a075-ecdf951ac8c4",
+    "source": "openalex",
+    "external_id": "https://openalex.org/W4402671039",
+    "title": "How Johnny Can Persuade LLMs to Jailbreak Them: Rethinking Persuasion to Challenge AI Safety by Humanizing LLMs",
+    "authors": [
+      "Yi Zeng",
+      "Hongpeng Lin",
+      "Jingwen Zhang",
+      "Diyi Yang",
+      "Ruoxi Jia"
+    ],
+    "publication_year": 2024,
+    "journal": "Proceedings of the conference - Association for Computational Linguistics. Meeting",
+    "doi": "https://doi.org/10.18653/v1/2024.acl-long.773",
+    "url": "https://openalex.org/W4402671039",
+    "abstract": "Most traditional AI safety research views models as machines and centers on algorithm-focused attacks developed by security experts. As large language models (LLMs) become increasingly common and competent, non-expert users can also impose risks during daily interactions. Observing this, we shift the perspective, by treating LLMs as human-like communicators to examine the interplay between everyday language interaction and AI safety. Specifically, we study how to persuade LLMs to jailbreak them. First, we propose a persuasion taxonomy derived from decades of social science research. Then, we apply the taxonomy to automatically generate persuasive adversarial prompts (PAP) to jailbreak LLMs. Results show that persuasion significantly increases the jailbreak risk across all risk categories: PAP consistently achieves an attack success rate of over 92% on Llama-2-7b-Chat, GPT-3.5, and GPT-4 in 10 trials, surpassing recent algorithm-focused attacks. On the defense side, we explore various mechanisms against PAP, find a significant gap in existing defenses, and advocate for more fundamental solutions for AI safety.",
+    "cited_by_count": 919,
+    "evidence_level": "cross_sectional",
+    "keywords": [
+      "Persuasion",
+      "Psychology",
+      "Social psychology"
+    ],
+    "related_theories": [],
+    "fetched_at": "2026-12-01T17:23:21.657284Z",
+    "relevance_score": 0.0
+  },
+  "af431cd8-2417-4360-b43b-b7d1e7948e95": {
+    "paper_id": "af431cd8-2417-4360-b43b-b7d1e7948e95",
+    "source": "openalex",
+    "external_id": "https://openalex.org/W4400236873",
+    "title": "The Influence of Perceived Value, Customer Satisfaction, and Trust on Loyalty in Entertainment Platforms",
+    "authors": [
+      "Kyeongmin Yum",
+      "Jong‐Nam Kim"
+    ],
+    "publication_year": 2024,
+    "journal": "Applied Sciences",
+    "doi": "https://doi.org/10.3390/app14135763",
+    "url": "https://openalex.org/W4400236873",
+    "abstract": "This study explores the intricate relationships between perceived value, customer satisfaction, trust, and loyalty in the context of the dynamic online entertainment platform industry. As the entertainment landscape has evolved from traditional formats to digital and interactive experiences, businesses face intense competition and the need to innovate to attract and retain users. This study introduces a comprehensive research model that defines perceived value in three dimensions: utilitarian, hedonic, and social. It also investigates the roles of customer satisfaction and trust as mediators in the connection between perceived value and loyalty. A survey of entertainment platform users reveals that enhancing utilitarian and hedonic values can increase customer satisfaction and that all three perceived value dimensions positively influence trust. Customer satisfaction partially mediates the relationship between utilitarian value and loyalty and fully mediates the relationship between hedonic value and loyalty; however, trust does not act as a mediator in this context. The theoretical implications enhance our understanding of these relationships while the managerial implications provide actionable insights for businesses seeking to refine their customer-focused approaches in the competitive online entertainment landscape.",
+    "cited_by_count": 351,
+    "evidence_level": "cohort_study",
+    "keywords": [
+      "Loyalty",
+      "Business",
+      "Entertainment",
+      "Value (mathematics)",
+      "Marketing",
+      "Context (archaeology)",
+      "Loyalty business model",
+      "Customer satisfaction"
+    ],
+    "related_theories": [],
+    "fetched_at": "2026-12-01T17:23:21.657512Z",
+    "relevance_score": 0.0
+  },
+  "8b27571e-fc41-419d-b12d-4d95d99b715f": {
+    "paper_id": "8b27571e-fc41-419d-b12d-4d95d99b715f",
+    "source": "openalex",
+    "external_id": "https://openalex.org/W4389201667",
+    "title": "When ChatGPT Gives Incorrect Answers: The Impact of Inaccurate Information by Generative AI on Tourism Decision-Making",
+    "authors": [
+      "Jeong Hyun Kim",
+      "Jungkeun Kim",
+      "Jooyoung Park",
+      "Changju Kim",
+      "Jihoon Jhang"
+    ],
+    "publication_year": 2023,
+    "journal": "Journal of Travel Research",
+    "doi": "https://doi.org/10.1177/00472875231212996",
+    "url": "https://openalex.org/W4389201667",
+    "abstract": "This study investigates how inaccurate information provided by ChatGPT impacts travelers’ acceptance of recommendations. Six experiments were conducted based on the accessibility-diagnosticity framework. These examined the moderating role of the prominence and type of incorrect information and their effects on decision-making. The results show that participants perceived more accuracy and trustworthiness, leading to stronger intentions to visit when incorrect information was absent. However, there was a decline in their intentions to visit when incorrect information was present and more prominent or in the same domain. This effect diminished when multiple domains were involved or when participants were focused on the initial task. The research highlights that both the prominence and type of incorrect information are boundary conditions and provides insights into AI applications in tourism. Furthermore, it offers practical implications for online travel agencies in terms of user interface and user experience design planning.",
+    "cited_by_count": 276,
+    "evidence_level": "cross_sectional",
+    "keywords": [
+      "Tourism",
+      "Trustworthiness",
+      "Task (project management)",
+      "Domain (mathematical analysis)",
+      "Psychology",
+      "Generative grammar",
+      "Computer science",
+      "Marketing"
+    ],
+    "related_theories": [],
+    "fetched_at": "2026-12-01T17:23:21.657635Z",
+    "relevance_score": 0.0
+  },
+  "b15f2dcd-65cd-4542-87a4-0159ff9fc2d2": {
+    "paper_id": "b15f2dcd-65cd-4542-87a4-0159ff9fc2d2",
+    "source": "openalex",
+    "external_id": "https://openalex.org/W4401285204",
+    "title": "A comprehensive study on factors influencing online impulse buying behavior: Evidence from Shopee video platform",
+    "authors": [
+      "Thi Thuy An Ngo",
+      "Hoang Lan Thanh Nguyen",
+      "Hoang Nguyen",
+      "Ho Truc Anh Mai",
+      "Thi Huyen Tran"
+    ],
+    "publication_year": 2024,
+    "journal": "Heliyon",
+    "doi": "https://doi.org/10.1016/j.heliyon.2024.e35743",
+    "url": "https://openalex.org/W4401285204",
+    "abstract": "The rapid expansion of online commerce has significantly altered consumer behavior, particularly among digitally-savvy Generation Z individuals. This research analyzes the influence of product presentation videos on online impulsive buying behaviors in this demographic, using the Shopee video platform as a case study. The study aims to investigate how various external factors, including time pressure (TP), quantity pressure (QP), economic benefits (EB), social influence (SI), visual (VS), and sound (SO), affect online impulse buying by mediating emotions of arousal (AR) and pleasure (PL). This study employed a quantitative approach, and data was collected through a Likert scale questionnaire using a non-probability sampling technique. PLS-SEM statistical analysis was utilized to assess the research model, exploring the interplay of these stimuli in shaping impulsive buying behavior on the Shopee platform, among 438 Vietnamese Generation Z. The study's results indicate significant impacts of all factors on arousal, while time pressure, quantity pressure, and economic benefits did not significantly influence pleasure. Notably, arousal and pleasure emerged as mediators shaping impulsive buying decisions among Generation Z. These findings indicate that strategic use of external factors can effectively trigger emotions, leading to impulsive buying among digital natives. This also offers valuable insights for marketers looking to enhance e-commerce strategies on platforms such as Shopee video. Marketers can trigger customers' impulsive buying by creating a sense of urgency (e.g. flash sales, limited quantities), useful online reviewing, and personalizing discounts. Additionally, using visual and sound strategies in a positive online experience can further enhance this behavior and shape preferences. This study's findings contribute to a deeper understanding of consumer behavior theories in the digital era, highlighting the intricate roles of arousal and pleasure in online",
+    "cited_by_count": 254,
+    "evidence_level": "cross_sectional",
+    "keywords": [
+      "Pleasure",
+      "Psychology",
+      "Impulse (physics)",
+      "Advertising",
+      "Affect (linguistics)",
+      "Likert scale",
+      "Marketing",
+      "Business"
+    ],
+    "related_theories": [],
+    "fetched_at": "2026-12-01T17:23:21.657686Z",
+    "relevance_score": 0.0
+  },
+  "43f1051a-c34f-4989-acc6-c63c036bf304": {
+    "paper_id": "43f1051a-c34f-4989-acc6-c63c036bf304",
+    "source": "openalex",
+    "external_id": "https://openalex.org/W4385566841",
+    "title": "Affect-as-Information: Customer and Employee Affective Displays as Expeditious Predictors of Customer Satisfaction",
+    "authors": [
+      "Shelly Ashtar",
+      "Galit B. Yom‐Tov",
+      "Anat Rafaeli",
+      "Jochen Wirtz"
+    ],
+    "publication_year": 2023,
+    "journal": "Journal of Service Research",
+    "doi": "https://doi.org/10.1177/10946705231194076",
+    "url": "https://openalex.org/W4385566841",
+    "abstract": "This study introduces affect-as-information theory to the service encounter, integrates it with the peak and end model of affect, and thereby shows that these dynamic customer and employee affective displays can be used to estimate post-encounter customer satisfaction. A large-scale dataset of 23,645 real-life text-based (i.e., chat) service encounters with a total of 301,280 genuine messages written by customers and employees were used to test our hypotheses. Automatic sentiment analysis was deployed to assess the affective displays of customers and employees in every individual text message as a service encounter unfolded. Our findings confirm that in addition to customers’ overall (mean) affective display, peak (i.e., highest positive or least negative), and end (final) affective displays explain customer satisfaction. Further, as customer displays may not fully capture their satisfaction process and employees understand the service quality they deliver, we propose and confirm that employee displayed affect explains further variance in customer satisfaction. We also find that the predictive power of affective displays is more pronounced in service failure than non-failure encounters. Together, these findings show that automatic monitoring beyond customer overall affect (i.e., adding customer peak and end, and employee affective displays) can expedite the evaluation of customer satisfaction.",
+    "cited_by_count": 34,
+    "evidence_level": "cross_sectional",
+    "keywords": [
+      "Affect (linguistics)",
+      "Customer satisfaction",
+      "Service quality",
+      "Service (business)",
+      "Customer delight",
+      "Psychology",
+      "Variance (accounting)",
+      "Business"
+    ],
+    "related_theories": [],
+    "fetched_at": "2026-12-01T17:23:27.668436Z",
+    "relevance_score": 0.0
+  },
+  "e29b4c08-224d-46e1-8506-005e42004705": {
+    "paper_id": "e29b4c08-224d-46e1-8506-005e42004705",
+    "source": "openalex",
+    "external_id": "https://openalex.org/W4411472395",
+    "title": "Large language models show amplified cognitive biases in moral decision-making",
+    "authors": [
+      "Vanessa Cheung",
+      "Maximilian Maier",
+      "Falk Lieder"
+    ],
+    "publication_year": 2025,
+    "journal": "Proceedings of the National Academy of Sciences",
+    "doi": "https://doi.org/10.1073/pnas.2412015122",
+    "url": "https://openalex.org/W4411472395",
+    "abstract": "As large language models (LLMs) become more widely used, people increasingly rely on them to make or advise on moral decisions. Some researchers even propose using LLMs as participants in psychology experiments. It is, therefore, important to understand how well LLMs make moral decisions and how they compare to humans. We investigated these questions by asking a range of LLMs to emulate or advise on people's decisions in realistic moral dilemmas. In Study 1, we compared LLM responses to those of a representative U.S. sample (N = 285) for 22 dilemmas, including both collective action problems that pitted self-interest against the greater good, and moral dilemmas that pitted utilitarian cost-benefit reasoning against deontological rules. In collective action problems, LLMs were more altruistic than participants. In moral dilemmas, LLMs exhibited stronger omission bias than participants: They usually endorsed inaction over action. In Study 2 (N = 474, preregistered), we replicated this omission bias and documented an additional bias: Unlike humans, most LLMs were biased toward answering \"no\" in moral dilemmas, thus flipping their decision/advice depending on how the question is worded. In Study 3 (N = 491, preregistered), we replicated these biases in LLMs using everyday moral dilemmas adapted from forum posts on Reddit. In Study 4, we investigated the sources of these biases by comparing models with and without fine-tuning, showing that they likely arise from fine-tuning models for chatbot applications. Our findings suggest that uncritical reliance on LLMs' moral decisions and advice could amplify human biases and introduce potentially problematic biases.",
+    "cited_by_count": 182,
+    "evidence_level": "cohort_study",
+    "keywords": [
+      "Psychology",
+      "Action (physics)",
+      "Social psychology",
+      "Moral reasoning",
+      "Moral dilemma",
+      "Quantum mechanics",
+      "Physics"
+    ],
+    "related_theories": [],
+    "fetched_at": "2026-12-01T17:23:29.488804Z",
+    "relevance_score": 0.0
+  },
+  "9ec23b22-bd12-48b7-9a30-0685c05f360e": {
+    "paper_id": "9ec23b22-bd12-48b7-9a30-0685c05f360e",
+    "source": "openalex",
+    "external_id": "https://openalex.org/W4415090975",
+    "title": "Dark Patterns Meet GUI Agents: LLM Agent Susceptibility to Manipulative Interfaces and the Role of Human Oversight",
+    "authors": [
+      "Jingyu Tang",
+      "Chaoran Chen",
+      "Jiawen Li",
+      "Zhiping Zhang",
+      "Bingcan Guo"
+    ],
+    "publication_year": 2026,
+    "journal": "CHI Conference on Human Factors in Computing Systems",
+    "doi": "https://doi.org/10.1145/3772318.3791568",
+    "url": "https://openalex.org/W4415090975",
+    "abstract": "The dark patterns, deceptive interface designs manipulating user behaviors, have been extensively studied for their effects on human decision-making and autonomy. Yet, with the rising prominence of LLM-powered GUI agents that automate tasks from high-level intents, understanding how dark patterns affect agents is increasingly important. We present a two-phase empirical study examining how agents, human participants, and human-AI teams respond to 16 types of dark patterns across diverse scenarios. Phase 1 highlights that agents often fail to recognize dark patterns, and even when aware, prioritize task completion over protective action. Phase 2 revealed divergent failure modes: humans succumb due to cognitive shortcuts and habitual compliance, while agents falter from procedural blind spots. Human oversight improved avoidance but introduced costs such as attentional tunneling and cognitive load. Our findings show neither humans nor agents are uniformly resilient, and collaboration introduces new vulnerabilities, suggesting design needs for transparency, adjustable autonomy, and oversight.",
+    "cited_by_count": 32,
+    "evidence_level": "cross_sectional",
+    "keywords": [
+      "Human–computer interaction",
+      "Task (project management)",
+      "Cognition",
+      "Affect (linguistics)",
+      "Computer science",
+      "Interface (matter)",
+      "User interface",
+      "Cognitive psychology"
+    ],
+    "related_theories": [],
+    "fetched_at": "2026-12-01T17:23:31.201558Z",
+    "relevance_score": 0.0
+  },
+  "68a083fd-294e-47c4-964c-cd91022a008f": {
+    "paper_id": "68a083fd-294e-47c4-964c-cd91022a008f",
+    "source": "openalex",
+    "external_id": "https://openalex.org/W4385884670",
+    "title": "The Hows and Whys of Dark Patterns: Categorizations and Privacy",
+    "authors": [
+      "Agnieszka Kitkowska"
+    ],
+    "publication_year": 2023,
+    "journal": "Springer eBooks",
+    "doi": "https://doi.org/10.1007/978-3-031-28643-8_9",
+    "url": "https://openalex.org/W4385884670",
+    "abstract": "When people interact with digital technologies, their choices are often driven in a specific direction, mainly through user interface designs—e.g., specific layout or content. Such guiding practices might be useful. They may help find desired information quicker or proceed with a given task more efficiently. Ultimately, they may contribute to improved usability and satisfaction that users experience during the interaction. However, some of such designs can mislead, manipulate, or trick users into choices that are beneficial to service providers but not necessarily to users. These designs are known as dark patterns, and their success relies on psychological characteristics, particularly exploiting decision-making processes’ weaknesses. The applicability of dark patterns is traditionally associated with e-commerce or marketing strategies aiming to increase sales. However, research shows that dark patterns also extend to online privacy, resulting in harms reaching beyond economic loss and exploiting the vulnerabilities of individuals. This chapter reviews research on dark patterns and explains some of the psychological bases that dark patterns rely on. The chapter focuses on privacy issues and discusses possible ways of preventing the detrimental effects of dark patterns, including their effects on business.",
+    "cited_by_count": 28,
+    "evidence_level": "cross_sectional",
+    "keywords": [
+      "Usability",
+      "Computer science",
+      "Internet privacy",
+      "Task (project management)",
+      "Service (business)",
+      "Great Rift",
+      "Data science",
+      "Human–computer interaction"
+    ],
+    "related_theories": [],
+    "fetched_at": "2026-12-01T17:23:31.201682Z",
+    "relevance_score": 0.0
+  },
+  "0ff14896-1d71-4238-86d5-f4d821a7ced4": {
+    "paper_id": "0ff14896-1d71-4238-86d5-f4d821a7ced4",
+    "source": "openalex",
+    "external_id": "https://openalex.org/W4414820664",
+    "title": "How AI and Human Behaviors Shape Psychosocial Effects of Extended Chatbot Use: A Longitudinal Randomized Controlled Study",
+    "authors": [
+      "Cathy Mengying Fang",
+      "Auren R. Liu",
+      "Valdemar Danry",
+      "Eunhae Lee",
+      "Samantha Chan"
+    ],
+    "publication_year": 2026,
+    "journal": "Research Square",
+    "doi": "https://doi.org/10.21203/rs.3.rs-8148142/v1",
+    "url": "https://openalex.org/W4414820664",
+    "abstract": "As people increasingly seek emotional support and companionship from AI chatbots, understanding how such interactions impact mental well-being becomes critical. We conducted a four-week randomized controlled experiment (n=981, >300k messages) to investigate how interaction modes (text, neutral voice, and engaging voice) and conversation types (open-ended, non-personal, and personal) influence four psychosocial outcomes: loneliness, social interaction with real people, emotional dependence on AI, and problematic AI usage. No significant effects were detected from experimental conditions, despite conversation analyses revealing differences in AI and human behavioral patterns across the conditions. Instead, participants who voluntarily used the chatbot more, regardless of assigned condition, showed consistently worse outcomes. Individuals' characteristics, such as higher trust and social attraction towards the AI chatbot, are associated with higher emotional dependence and problematic use. These findings raise deeper questions about how artificial companions may reshape the ways people seek, sustain, and substitute human connections.",
+    "cited_by_count": 468,
+    "evidence_level": "cross_sectional",
+    "keywords": [
+      "Chatbot",
+      "Conversation",
+      "Psychology",
+      "Psychosocial",
+      "Randomized controlled trial",
+      "Developmental psychology",
+      "Social relation",
+      "Interpersonal communication"
+    ],
+    "related_theories": [],
+    "fetched_at": "2026-12-01T17:23:32.781202Z",
+    "relevance_score": 0.0
+  },
+  "26a10138-6cc0-4024-8d35-9d02a913fd64": {
+    "paper_id": "26a10138-6cc0-4024-8d35-9d02a913fd64",
+    "source": "openalex",
+    "external_id": "https://openalex.org/W4391446790",
+    "title": "Quantitative ABCD Analysis: Consumers’ Purchase Intention for Eco-friendly Bags",
+    "authors": [
+      "V. Ashwini",
+      "P. S. Aithal"
+    ],
+    "publication_year": 2024,
+    "journal": "International Journal of Management Technology and Social Sciences",
+    "doi": "https://doi.org/10.47992/ijmts.2581.6012.0330",
+    "url": "https://openalex.org/W4391446790",
+    "abstract": "Purpose: The study aims to examine customers’ purchasing intentions for eco-friendly bags using the ABCD analytical methodology. It uses factor analysis and elementary analysis to evaluate some of the benefits, drawbacks, limitations, and advantages of eco-friendly bags, offering a through grasp of the problems and their possible advantages. Design/Methodology/Approach: This study analyzed published papers using the ABCD analysis framework, using quantitative analysis in focus group interactions to identify key attributes and variables influencing consumers’ intentions to purchase eco-friendly bags, thereby providing valuable insights. Findings/Result: The ABCD analytical approach indicates that both organizations and individuals are utilizing sustainable strategies to tackle pressing issues. Consumers’ intentions toward buying eco-friendly bags are high, suggesting that eco-friendly bags are a more effective option than single-use plastic bags, as confirmed by focus group discussions. Originality/Value: This study employs the ABCD analysis method to analyze consumers’ willingness to purchase eco-friendly bags. The study explores consumer behaviour and factors influencing purchase decisions through determinant issues, key attributes, factor analysis, and elementary analysis. Paper Type: Empirical Analysis",
+    "cited_by_count": 54,
+    "evidence_level": "cohort_study",
+    "keywords": [
+      "Business",
+      "Advertising",
+      "Environmentally friendly",
+      "Marketing",
+      "Ecology",
+      "Biology"
+    ],
+    "related_theories": [],
+    "fetched_at": "2026-12-01T17:23:34.375870Z",
+    "relevance_score": 0.0
+  },
+  "62f4a85f-5271-4aa7-a311-44e0f15fb3c9": {
+    "paper_id": "62f4a85f-5271-4aa7-a311-44e0f15fb3c9",
+    "source": "openalex",
+    "external_id": "https://openalex.org/W4412026979",
+    "title": "The Influence of Brand Image and Brand Trust on The Decision to Study in the Tax Accounting Study Program (Case Study at Politeknik Unggul LP3M)",
+    "authors": [
+      "Ratih Amelia",
+      "Debora Tambunan",
+      "Albert Albert"
+    ],
+    "publication_year": 2024,
+    "journal": "Journal of Finance Integration and Business Independence",
+    "doi": "https://doi.org/10.64276/jofibi.v1i1.8",
+    "url": "https://openalex.org/W4412026979",
+    "abstract": "This study examines the impact of brand image and brand trust on students' selection of Politeknik Unggul LP3M as their higher education institution. In the intensifying rivalry within the education sector, comprehending the determinants that affect prospective students' decisions is crucial. Brand image reflects public opinion of an institution, whereas brand trust signifies confidence in the institution's quality and dedication. This research utilized a quantitative methodology, gathering data using a questionnaire survey. The study's population consisted of all new students at Politeknik Unggul LP3M, from which a purposive sampling method was employed to pick a sample of 150 respondents. We employed regression analysis to assess the influence of independent variables on the decision-making process. The findings indicated that brand image and brand trust substantially affected students' choices. The managerial implications of these findings indicate that the administration of Politeknik Unggul LP3M must enhance its brand image by advocating for academic excellence, contemporary facilities, and community engagement. Moreover, maintaining uniformity in service and clarity in information helps enhance brand trust. We anticipate that this strategy will enhance the institution's competitiveness and attract additional students. The study's shortcomings encompass restricting the sample to new Politeknik Unggul LP3M students, potentially failing to fully represent the broader population of prospective students. We recommend broadening the sample size and incorporating more pertinent variables in subsequent study",
+    "cited_by_count": 43,
+    "evidence_level": "cross_sectional",
+    "keywords": [
+      "Business",
+      "Brand image",
+      "Marketing"
+    ],
+    "related_theories": [],
+    "fetched_at": "2026-12-01T17:23:34.375911Z",
+    "relevance_score": 0.0
+  },
+  "2d56181c-e5ad-47d5-ada8-02c97cedb368": {
+    "paper_id": "2d56181c-e5ad-47d5-ada8-02c97cedb368",
+    "source": "openalex",
+    "external_id": "https://openalex.org/W4401289066",
+    "title": "Building resilience in small businesses through effective relationship management and stakeholder engagement",
+    "authors": [
+      "Theodore Narku Odonkor",
+      "Oghenekome Urefe",
+      "Edith Ebele Agu",
+      "Shadrack Obeng"
+    ],
+    "publication_year": 2024,
+    "journal": "International Journal of Management & Entrepreneurship Research",
+    "doi": "https://doi.org/10.51594/ijmer.v6i8.1368",
+    "url": "https://openalex.org/W4401289066",
+    "abstract": "In an increasingly volatile and competitive business environment, building resilience is essential for the survival and growth of small businesses. This paper explores how effective relationship management and stakeholder engagement can strengthen resilience in small enterprises. The focus is on developing strong relationships with customers, employees, suppliers, and the broader community, alongside fostering transparent communication and trust. Effective relationship management begins with understanding and addressing the needs and expectations of key stakeholders. For small businesses, maintaining strong customer relationships is paramount. This involves delivering exceptional customer service, personalized experiences, and consistent value. By actively listening to customer feedback and adapting to their evolving preferences, businesses can enhance customer loyalty and reduce churn rates. Employee engagement is another critical aspect of building resilience. Engaged employees are more productive, innovative, and committed to the company's success. Small businesses should prioritize creating a positive work environment, offering opportunities for professional growth, and recognizing employee contributions. Open communication channels and inclusive decision-making processes can further boost employee morale and retention. Supplier relationships also play a vital role in business resilience. Establishing reliable and mutually beneficial partnerships with suppliers ensures a steady flow of essential goods and services. Small businesses should negotiate favorable terms, maintain transparent communication, and diversify their supplier base to mitigate risks associated with supply chain disruptions. Community engagement and corporate social responsibility (CSR) initiatives enhance the reputation and credibility of small businesses. By actively participating in community development and environmental sustainability efforts, businesses can build strong local networks and",
+    "cited_by_count": 42,
+    "evidence_level": "cross_sectional",
+    "keywords": [
+      "Business",
+      "Customer base",
+      "Marketing",
+      "Stakeholder engagement",
+      "Public relations",
+      "Stakeholder",
+      "Resilience (materials science)",
+      "Knowledge management"
+    ],
+    "related_theories": [],
+    "fetched_at": "2026-12-01T17:23:34.375979Z",
+    "relevance_score": 0.0
+  },
+  "0e335c40-5665-4893-b9d1-16179d8990b9": {
+    "paper_id": "0e335c40-5665-4893-b9d1-16179d8990b9",
+    "source": "openalex",
+    "external_id": "https://openalex.org/W4392960158",
+    "title": "INNOVATIVE APPROACHES TO SUSTAINABLE SUPPLY CHAIN MANAGEMENT IN THE MANUFACTURING INDUSTRY: A SYSTEMATIC LITERATURE REVIEW",
+    "authors": [
+      "Hasib Ahmed",
+      "Mahboob Al Bashar",
+      "Md Abu Taher",
+      "Md Ashiqur Rahman"
+    ],
+    "publication_year": 2024,
+    "journal": "GLOBAL MAINSTREAM JOURNAL",
+    "doi": "https://doi.org/10.62304/jieet.v3i02.81",
+    "url": "https://openalex.org/W4392960158",
+    "abstract": "This systematic literature review examines innovative approaches to Sustainable Supply Chain Management (SSCM) within the manufacturing sector, an area increasingly recognised as critical due to ethical imperatives and economic incentives. We evaluated studies sourced from Scopus, Web of Science, and PubMed, adhering to strict eligibility criteria emphasising SSCM's applicability to manufacturing. Our search and screening process identified 381 studies, from which 46 were selected for an in-depth review of technological innovations and collaborative strategies. Preliminary analysis indicates that SSCM integration correlates positively with operational efficiency, cost-effectiveness, and environmental sustainability. Despite potential limitations such as methodological diversity among studies and publication bias, the findings highlight the importance of technology and collaboration in advancing SSCM. These results indicate the need for further investigation into the long-term effects and adaptability of SSCM in various manufacturing environments.",
+    "cited_by_count": 43,
+    "evidence_level": "cross_sectional",
+    "keywords": [
+      "Scopus",
+      "Sustainability",
+      "Supply chain",
+      "Incentive",
+      "Systematic review",
+      "Business",
+      "Adaptability",
+      "Process (computing)"
+    ],
+    "related_theories": [],
+    "fetched_at": "2026-12-01T17:23:36.188057Z",
+    "relevance_score": 0.0
+  },
+  "7aefafe1-af07-4e0c-a729-5591e8840296": {
+    "paper_id": "7aefafe1-af07-4e0c-a729-5591e8840296",
+    "source": "openalex",
+    "external_id": "https://openalex.org/W7213269828",
+    "title": "Voice Through Divestment",
+    "authors": [
+      "Marco Becht",
+      "Anete Pajuste",
+      "Anna Toniolo"
+    ],
+    "publication_year": 2023,
+    "journal": null,
+    "doi": "https://doi.org/10.67929/ecgi-fin-900-2023",
+    "url": "https://openalex.org/W7213269828",
+    "abstract": "A common argument against divestment is that it discards voting power and has a small effect on stock prices. We argue that divestment is a statement of disapproval that aligns actions with words for effectiveness. We show that the Go Fossil Free divestment movement is a narrative with impact. Viral divestment pledges depressed the share prices of all high carbon emitters, including those with no divestment. Peak virality coincided with a concurrent rise in the carbon premium and preceded net-zero commitments. The introduction of these commitments effectively recast divestment from a moral statement to a strategic exercise in risk management.",
+    "cited_by_count": 38,
+    "evidence_level": "cross_sectional",
+    "keywords": [
+      "Divestment",
+      "Argument (complex analysis)",
+      "Stock (firearms)",
+      "Voting",
+      "Business",
+      "Action (physics)",
+      "Statement (logic)",
+      "Power (physics)"
+    ],
+    "related_theories": [],
+    "fetched_at": "2026-12-01T17:23:36.188226Z",
+    "relevance_score": 0.0
+  },
+  "1f46f25f-f382-4670-ac6f-ace567646dd0": {
+    "paper_id": "1f46f25f-f382-4670-ac6f-ace567646dd0",
+    "source": "openalex",
+    "external_id": "https://openalex.org/W4410787763",
+    "title": "Interactive Viral Marketing Through Big Data Analytics, Influencer Networks, AI Integration, and Ethical Dimensions",
+    "authors": [
+      "Leonidas Theodorakopoulos",
+      "Alexandra Theodoropoulou",
+      "Christos Klavdianos"
+    ],
+    "publication_year": 2025,
+    "journal": "Journal of theoretical and applied electronic commerce research",
+    "doi": "https://doi.org/10.3390/jtaer20020115",
+    "url": "https://openalex.org/W4410787763",
+    "abstract": "The rapid growth of digital platforms has fundamentally reshaped network and viral marketing, profoundly transforming how information spreads across social networks and influences consumer behavior. This comprehensive review synthesizes theoretical, computational, and ethical perspectives into an integrated narrative, providing novel insights into the mechanisms driving information diffusion within contemporary interactive marketing. By integrating foundational concepts from social network theory, advanced graph models, and behavioral dynamics, the paper demonstrates how the interplay between network structures, influencer behaviors, and AI-driven algorithms significantly redefines traditional marketing paradigms. A distinctive theoretical contribution of this study lies in its innovative combination of Big Data analytics with AI-based predictive modeling, explicitly revealing how real-time algorithmic personalization not only enhances marketing effectiveness but also creates new ethical tensions surrounding misinformation, algorithmic bias, and consumer vulnerability. Addressing recent calls for greater theoretical originality and narrative coherence in interactive marketing research, this review explicitly highlights how these insights resolve critical theoretical puzzles and clarify contemporary ethical dilemmas. Additionally, the paper identifies emerging trends—including Web3 marketing, decentralized platforms, and neuroscience-driven targeting—offering clear future research directions. Through its integrative, narrative-driven framework, this study significantly advances interactive marketing theory, providing essential guidance for scholars and practitioners navigating the evolving complexities of digital influence.",
+    "cited_by_count": 143,
+    "evidence_level": "cross_sectional",
+    "keywords": [
+      "Viral marketing",
+      "Big data",
+      "Analytics",
+      "Influencer marketing",
+      "Data science",
+      "Computer science",
+      "Business",
+      "Marketing"
+    ],
+    "related_theories": [],
+    "fetched_at": "2026-12-01T17:23:37.143197Z",
+    "relevance_score": 0.0
+  },
+  "f428877c-c351-4265-86b0-54637a634cc3": {
+    "paper_id": "f428877c-c351-4265-86b0-54637a634cc3",
+    "source": "openalex",
+    "external_id": "https://openalex.org/W4410503761",
+    "title": "A SYSTEMATIC LITERATURE REVIEW OF USER-CENTRIC DESIGN IN DIGITAL BUSINESS SYSTEMS ENHANCING ACCESSIBILITY, ADOPTION, AND ORGANIZATIONAL IMPACT",
+    "authors": [
+      "Tonmoy Barua",
+      "Md Arifur Rahman"
+    ],
+    "publication_year": 2023,
+    "journal": "American Journal of Scholarly Research and Innovation",
+    "doi": "https://doi.org/10.63125/36w7fn47",
+    "url": "https://openalex.org/W4410503761",
+    "abstract": "In the digital era, user-centric design (UCD) has emerged as a foundational paradigm in the development of digital business systems (DBS), directly shaping system accessibility, user adoption behavior, and overall organizational performance. This systematic literature review critically examines the influence of UCD principles on the design, implementation, and evaluation of digital platforms across various enterprise contexts. A total of 124 peer-reviewed articles, published between 2010 and 2023, were systematically selected through PRISMA-guided criteria and thematically analyzed to identify prevailing methodologies, user experience (UX) strategies, and evaluation frameworks used in real-world deployments. The findings demonstrate that the integration of UCD approaches—particularly those involving participatory design, iterative prototyping, and user feedback loops—significantly enhances interface usability, reduces cognitive barriers, and improves engagement among diverse user populations. Moreover, UCD practices are increasingly linked with measurable organizational benefits such as higher system adoption rates, lower training and support costs, faster task completion, and greater employee-customer interaction quality. This review also highlights a strategic shift within organizations: from reactive usability testing to the proactive embedding of user-centric principles into early-stage requirement analysis and systems architecture. Despite these advances, critical gaps remain. The literature reveals insufficient exploration of inclusive design practices for underrepresented user groups, limited scalability of UCD methods across complex or multi-platform enterprise systems, and a lack of longitudinal metrics for tracking long-term organizational return on investment (ROI). Additionally, there is a need for deeper integration of behavioral and cognitive psychology into UCD evaluation models to fully understand user motivation and trust. By synthesizing interdisci",
+    "cited_by_count": 114,
+    "evidence_level": "cross_sectional",
+    "keywords": [
+      "Business",
+      "Systematic review",
+      "Knowledge management",
+      "Process management",
+      "Computer science",
+      "MEDLINE",
+      "Political science",
+      "Law"
+    ],
+    "related_theories": [],
+    "fetched_at": "2026-12-01T17:23:37.143298Z",
+    "relevance_score": 0.0
+  },
+  "d6b5509f-df4c-4a99-b428-af08eb32e3ac": {
+    "paper_id": "d6b5509f-df4c-4a99-b428-af08eb32e3ac",
+    "source": "openalex",
+    "external_id": "https://openalex.org/W4414421981",
+    "title": "Key determinants of online impulse buying behavior: A study from TikTok Shop users in Vietnam",
+    "authors": [
+      "Thi Thuy An Ngo",
+      "Hoang Lan Thanh Nguyen",
+      "Ho Truc Anh Mai",
+      "Hoang Phi Nguyen"
+    ],
+    "publication_year": 2025,
+    "journal": "Acta Psychologica",
+    "doi": "https://doi.org/10.1016/j.actpsy.2025.105593",
+    "url": "https://openalex.org/W4414421981",
+    "abstract": "This study focused on TikTok Shop to examine how factors such as time pressure, quantity pressure, economic benefit, social influence, entertainment experience, and information usefulness influence online impulse buying behavior, both directly and through emotional factors like arousal. Financial capacity was tested as a moderating variable in the relationship between emotional factors and impulsive buying behavior, while demographic variables such as age, gender, and income were included as controls. A total of 440 valid responses were collected from TikTok Shop users in Vietnam using a convenience sampling method. Data analysis and hypothesis testing were performed using Partial Least Squares Structural Equation Modeling (PLS-SEM) with SmartPLS version 4.0. The results showed that, except for the direct effects of information usefulness and quantity pressure, which were not statistically significant, all hypothesized relationships were supported. Additionally, the findings confirmed the moderating effect of financial capacity and the relevance of demographic controls in explaining impulsive buying behavior. The study offers insights for marketers and policymakers and provides recommendations for future research. This study also advances the theoretical understanding of consumer behavior in e-commerce by affirming psychological theories that link heightened emotional arousal to diminished self-control, thereby fostering impulsive purchasing.",
+    "cited_by_count": 57,
+    "evidence_level": "cross_sectional",
+    "keywords": [
+      "Structural equation modeling",
+      "Psychology",
+      "Impulse (physics)",
+      "Advertising",
+      "Relevance (law)",
+      "Social psychology",
+      "Variables",
+      "Marketing"
+    ],
+    "related_theories": [],
+    "fetched_at": "2026-12-01T17:23:38.486490Z",
+    "relevance_score": 0.0
+  },
+  "3d887102-d077-44b8-a178-a4916d32730f": {
+    "paper_id": "3d887102-d077-44b8-a178-a4916d32730f",
+    "source": "openalex",
+    "external_id": "https://openalex.org/W7220607521",
+    "title": "A Systematic Review of Proactive Work Behavior: Future Research Recommendation",
+    "authors": [
+      "Andika Setia Pratama",
+      "Ahmad Rizki Sridadi",
+      "Anis Eliyana",
+      "Rachmawati Dewi Anggraini",
+      "Nurul Liyana Mohd Kamil"
+    ],
+    "publication_year": 2023,
+    "journal": "The Journal of Behavioral Science",
+    "doi": null,
+    "url": "https://openalex.org/W7220607521",
+    "abstract": "Fifteen years since it was first put forward, proactive work behavior has become the attention of academics within the scope of organizational behavior. The development of proactive work behavior can be observed from the increasing number of studies every year. In response to these developments, five literature reviews were conducted to provide direction for the development of proactive work behavior research. However, only one literature review has mapped out previous research on proactive work behavior. Therefore, this systematic literature review (SLR) aimed to do a broader mapping by including research samples, measurement instruments, antecedents, and consequences of proactive work behavior. A total of 70 research articles published in the Scopus database during 2007-2022 were used for this SLR. The mapping results show the dominance of employees as a research sample which covers more than half of the research articles. Meanwhile, instruments with fewer items tend to be adopted to measure proactive work behavior. The findings related to antecedents and consequences are dominated by individual aspects and do not explore team/group and organizational aspects. In response to these findings, further research needs to be directed to explore proactive work behavior in certain professional and organizational contexts. Furthermore, the measurement instrument for proactive work behavior needs to be further developed by considering organizational characteristics, both private and public sector. Regarding antecedents and consequences, team/group and organizational dynamics need to be explored further by future research so that there is no stagnation in the progress of the development of proactive work behavior studies.",
+    "cited_by_count": 40,
+    "evidence_level": "systematic_review",
+    "keywords": [
+      "Proactivity",
+      "Work (physics)",
+      "Scope (computer science)",
+      "Knowledge management",
+      "Psychology",
+      "Dominance (genetics)",
+      "Scopus",
+      "Work behavior"
+    ],
+    "related_theories": [],
+    "fetched_at": "2026-12-01T17:23:38.486536Z",
+    "relevance_score": 0.0
+  },
+  "96ae2002-c138-4d4c-801a-e2e18438735c": {
+    "paper_id": "96ae2002-c138-4d4c-801a-e2e18438735c",
+    "source": "openalex",
+    "external_id": "https://openalex.org/W4402775298",
+    "title": "LLM economicus? Mapping the Behavioral Biases of LLMs via Utility Theory",
+    "authors": [
+      "Jillian Ross",
+      "Yoon Kim",
+      "Andrew W. Lo"
+    ],
+    "publication_year": 2024,
+    "journal": "SSRN Electronic Journal",
+    "doi": "https://doi.org/10.2139/ssrn.4926791",
+    "url": "https://openalex.org/W4402775298",
+    "abstract": null,
+    "cited_by_count": 114,
+    "evidence_level": "cross_sectional",
+    "keywords": [
+      "Homo economicus",
+      "Behavioral economics",
+      "Economics",
+      "Prospect theory",
+      "Psychology",
+      "Positive economics",
+      "Microeconomics",
+      "Neoclassical economics"
+    ],
+    "related_theories": [],
+    "fetched_at": "2026-12-01T17:23:45.560847Z",
+    "relevance_score": 0.0
+  },
+  "7c68e556-11fc-49e2-8239-e106e8e8b509": {
+    "paper_id": "7c68e556-11fc-49e2-8239-e106e8e8b509",
+    "source": "openalex",
+    "external_id": "https://openalex.org/W4396979119",
+    "title": "A meta-analysis of loss aversion in risky contexts",
+    "authors": [
+      "Lukasz Walasek",
+      "Timothy L. Mullett",
+      "Neil Stewart"
+    ],
+    "publication_year": 2024,
+    "journal": "Journal of Economic Psychology",
+    "doi": "https://doi.org/10.1016/j.joep.2024.102740",
+    "url": "https://openalex.org/W4396979119",
+    "abstract": "Loss aversion is widely regarded as the most robust and ubiquitous finding in behavioural economics. According to the loss aversion hypothesis, the subjective value of losses exceeds the subjective value of equivalent gains. One common assumption in the literature is that this asymmetry represents a fundamental and stable feature of people’s preferences. In cumulative prospect theory, loss aversion is captured by the lambda (λ) parameter, which controls the steepness of the value function for losses. Estimates of λ by Tversky and Kahneman (1992) found evidence for considerable overweighting of losses in risky choice (λ = 2.25). But others find very different levels of loss aversion, with some reporting weak loss aversion or even loss neutrality. In order to assess what is the average level of λ reported in the literature, we set out to conduct a meta-analysis of studies in which λ parameter of the cumulative prospect theory parameter was estimated from individual choices between risky prospects. We draw three conclusions. First, surprisingly few studies have estimated λ by fitting the prospect theory to individual choices between mixed gambles, and there are only a few available datasets suitable to perform model fitting. Second, much of the data are of poor quality, making it impossible to obtain precise estimates of the prospect theory’s parameters. Third, using a random-effect meta-analysis upon the available data, we found a small λ of 1.31, 95% CI [1.10, 1.53].",
+    "cited_by_count": 107,
+    "evidence_level": "meta_analysis",
+    "keywords": [
+      "Loss aversion",
+      "Prospect theory",
+      "Cumulative prospect theory",
+      "Econometrics",
+      "Economics",
+      "Value (mathematics)",
+      "Risk aversion (psychology)",
+      "Meta-analysis"
+    ],
+    "related_theories": [],
+    "fetched_at": "2026-12-01T17:23:45.560954Z",
     "relevance_score": 0.0
   }
 }

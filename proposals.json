@@ -99,5 +99,21 @@
     "approved": null,
     "reviewed_at": null,
     "reviewer_notes": null
+  },
+  {
+    "proposal_id": "3430f2eb-fcd4-4142-ae25-38899eea1f16",
+    "created_at": "2026-12-01T17:23:48.081598Z",
+    "proposal_type": "evidence_update",
+    "target": "loss_aversion",
+    "current_value": 0.95,
+    "proposed_value": 0.98,
+    "justification": "ورقة meta_analysis من 2024 باستشهادات 107 تدعم نظرية 'تأثير الخوف من الخسارة'. عنوان الورقة: A meta-analysis of loss aversion in risky contexts",
+    "supporting_paper_ids": [
+      "7c68e556-11fc-49e2-8239-e106e8e8b509"
+    ],
+    "confidence": 0.8,
+    "approved": null,
+    "reviewed_at": null,
+    "reviewer_notes": null
   }
 ]
