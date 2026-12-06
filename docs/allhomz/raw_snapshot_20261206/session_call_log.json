@@ -1,0 +1,315 @@
+{
+ "description": "Log of every EasyOrders and Shopify call made in the ALLHOMZ live-verification session on 2026-12-06, extracted from the session transcript. Times are the session's own clock (UTC) unless the field says server header. Shopify responses carry no server time header.",
+ "canonical_hash_method": "sha256 of json.dumps(obj, sort_keys=True, ensure_ascii=False, separators=(',', ':')) encoded as UTF-8; obj is the EasyOrders response body, or one Shopify product node",
+ "calls": [
+  {
+   "call_sent_at": "2026-12-06T00:13:18.702Z",
+   "result_received_at": "2026-12-06T00:13:21.063Z",
+   "system": "Shopify",
+   "tool": "store_info",
+   "is_error": false,
+   "result_bytes": 523,
+   "request": "store_info"
+  },
+  {
+   "call_sent_at": "2026-12-06T00:13:19.755Z",
+   "result_received_at": "2026-12-06T00:13:23.188Z",
+   "system": "EasyOrders",
+   "tool": "list_products",
+   "is_error": false,
+   "result_bytes": 1537,
+   "request": "list_products limit=1&page=1",
+   "note": "general list call; returned one record outside the sample; its values were not used and are not included here"
+  },
+  {
+   "call_sent_at": "2026-12-06T00:17:24.404Z",
+   "result_received_at": "2026-12-06T00:17:25.255Z",
+   "system": "EasyOrders",
+   "tool": "easyorders_get",
+   "is_error": false,
+   "result_bytes": 14842,
+   "request": "GET products/9b7bc000-64ac-4ac4-a684-4fe617fcf05b",
+   "status_code": 200,
+   "server_date_header": "Sun, 06 Dec 2026 00:17:25 GMT",
+   "returned_id": "9b7bc000-64ac-4ac4-a684-4fe617fcf05b",
+   "body_canonical_sha256": "1d8126fd793b5fbbeca6feedfb90fae22d97bad6ce2497e99b368f9cada895e7"
+  },
+  {
+   "call_sent_at": "2026-12-06T00:17:24.985Z",
+   "result_received_at": "2026-12-06T00:17:25.846Z",
+   "system": "EasyOrders",
+   "tool": "easyorders_get",
+   "is_error": false,
+   "result_bytes": 12519,
+   "request": "GET products/34fad933-19bd-4c1f-bae9-11eb46c823ed",
+   "status_code": 200,
+   "server_date_header": "Sun, 06 Dec 2026 00:17:25 GMT",
+   "returned_id": "34fad933-19bd-4c1f-bae9-11eb46c823ed",
+   "body_canonical_sha256": "5b32251351badec25dcadc3cb52fa914c755fd58311f6bea2caf3d67294e337e"
+  },
+  {
+   "call_sent_at": "2026-12-06T00:17:25.565Z",
+   "result_received_at": "2026-12-06T00:17:26.602Z",
+   "system": "EasyOrders",
+   "tool": "easyorders_get",
+   "is_error": false,
+   "result_bytes": 22794,
+   "request": "GET products/18a53f75-0130-4785-901d-64345b7369ad",
+   "status_code": 200,
+   "server_date_header": "Sun, 06 Dec 2026 00:17:26 GMT",
+   "returned_id": "18a53f75-0130-4785-901d-64345b7369ad",
+   "body_canonical_sha256": "f6885de24ad042fb4108396b8e50a4b508b5224aa5fadcb6d41514c9b1388073"
+  },
+  {
+   "call_sent_at": "2026-12-06T00:17:26.145Z",
+   "result_received_at": "2026-12-06T00:17:26.991Z",
+   "system": "EasyOrders",
+   "tool": "easyorders_get",
+   "is_error": false,
+   "result_bytes": 6849,
+   "request": "GET products/82c7d9e7-db11-4506-9dcf-814b130a63af",
+   "status_code": 200,
+   "server_date_header": "Sun, 06 Dec 2026 00:17:26 GMT",
+   "returned_id": "82c7d9e7-db11-4506-9dcf-814b130a63af",
+   "body_canonical_sha256": "fe9260a3607235000e525d6cf64497ed4ac5a6a51fe7522c415b60df6f9a9fe5"
+  },
+  {
+   "call_sent_at": "2026-12-06T00:17:26.569Z",
+   "result_received_at": "2026-12-06T00:17:27.740Z",
+   "system": "EasyOrders",
+   "tool": "easyorders_get",
+   "is_error": false,
+   "result_bytes": 50663,
+   "request": "GET products/dca2eaaf-abe9-477f-b75f-b2c5e3b431d6",
+   "status_code": 200,
+   "server_date_header": "Sun, 06 Dec 2026 00:17:27 GMT",
+   "returned_id": "dca2eaaf-abe9-477f-b75f-b2c5e3b431d6",
+   "body_canonical_sha256": "bdefa72a2db19d9ffe25138cb4d61645ff93973ae6b9a46608406fde8eabff81"
+  },
+  {
+   "call_sent_at": "2026-12-06T00:17:41.046Z",
+   "result_received_at": "2026-12-06T00:17:41.403Z",
+   "system": "Shopify",
+   "tool": "graphql_query",
+   "is_error": true,
+   "result_bytes": 847,
+   "request": "graphql_query",
+   "query_sha256": "312f42e6b5f39e83214a08a4e10eafc0a13e25521c0667efa534b09e1134e71a",
+   "variables": {
+    "ids": [
+     "gid://shopify/Product/15526636650811",
+     "gid://shopify/Product/15526632816955",
+     "gid://shopify/Product/15526627213627",
+     "gid://shopify/Product/15526631407931",
+     "gid://shopify/Product/15527423541563"
+    ]
+   }
+  },
+  {
+   "call_sent_at": "2026-12-06T00:17:44.933Z",
+   "result_received_at": "2026-12-06T00:17:45.800Z",
+   "system": "Shopify",
+   "tool": "graphql_query",
+   "is_error": false,
+   "result_bytes": 58008,
+   "request": "graphql_query",
+   "query_sha256": "74b230b8105c61cfd8ea8abdae8400dd70da097515e8ee08ce7fbc98939b3fef",
+   "variables": {
+    "ids": [
+     "gid://shopify/Product/15526636650811",
+     "gid://shopify/Product/15526632816955",
+     "gid://shopify/Product/15526627213627",
+     "gid://shopify/Product/15526631407931",
+     "gid://shopify/Product/15527423541563"
+    ]
+   },
+   "returned_nodes": [
+    {
+     "id": "gid://shopify/Product/15526636650811",
+     "node_canonical_sha256": "bc78c8079b968f9c312def83bd1592222fee8b7e1fff6ee251151c42c88a8f72"
+    },
+    {
+     "id": "gid://shopify/Product/15526632816955",
+     "node_canonical_sha256": "71eb9c548e3c4fffe9b5f5a3df3f0ed4fe6c2a9a8af5a013b4c3d484dbf67ba3"
+    },
+    {
+     "id": "gid://shopify/Product/15526627213627",
+     "node_canonical_sha256": "d137d2aafff6623f0dc8396873e756f138eedf096157d9e4f90795e144e800ea"
+    },
+    {
+     "id": "gid://shopify/Product/15526631407931",
+     "node_canonical_sha256": "bd9bc6597cdc7484fce340d79a400ac1cf7fa8c6bd2df474a9c78c9a1dc39fe2"
+    },
+    {
+     "id": "gid://shopify/Product/15527423541563",
+     "node_canonical_sha256": "5783005e7481129a510b3b1e3f08f2d16f1441a03848ac78eba4798d676d9092"
+    }
+   ]
+  },
+  {
+   "call_sent_at": "2026-12-06T00:23:32.430Z",
+   "result_received_at": "2026-12-06T00:23:33.263Z",
+   "system": "EasyOrders",
+   "tool": "easyorders_get",
+   "is_error": false,
+   "result_bytes": 14842,
+   "request": "GET products/9b7bc000-64ac-4ac4-a684-4fe617fcf05b",
+   "status_code": 200,
+   "server_date_header": "Sun, 06 Dec 2026 00:23:33 GMT",
+   "returned_id": "9b7bc000-64ac-4ac4-a684-4fe617fcf05b",
+   "body_canonical_sha256": "1d8126fd793b5fbbeca6feedfb90fae22d97bad6ce2497e99b368f9cada895e7"
+  },
+  {
+   "call_sent_at": "2026-12-06T00:23:33.168Z",
+   "result_received_at": "2026-12-06T00:23:33.848Z",
+   "system": "EasyOrders",
+   "tool": "easyorders_get",
+   "is_error": false,
+   "result_bytes": 12519,
+   "request": "GET products/34fad933-19bd-4c1f-bae9-11eb46c823ed",
+   "status_code": 200,
+   "server_date_header": "Sun, 06 Dec 2026 00:23:33 GMT",
+   "returned_id": "34fad933-19bd-4c1f-bae9-11eb46c823ed",
+   "body_canonical_sha256": "5b32251351badec25dcadc3cb52fa914c755fd58311f6bea2caf3d67294e337e"
+  },
+  {
+   "call_sent_at": "2026-12-06T00:23:33.852Z",
+   "result_received_at": "2026-12-06T00:23:34.658Z",
+   "system": "EasyOrders",
+   "tool": "easyorders_get",
+   "is_error": false,
+   "result_bytes": 22794,
+   "request": "GET products/18a53f75-0130-4785-901d-64345b7369ad",
+   "status_code": 200,
+   "server_date_header": "Sun, 06 Dec 2026 00:23:34 GMT",
+   "returned_id": "18a53f75-0130-4785-901d-64345b7369ad",
+   "body_canonical_sha256": "f6885de24ad042fb4108396b8e50a4b508b5224aa5fadcb6d41514c9b1388073"
+  },
+  {
+   "call_sent_at": "2026-12-06T00:23:34.642Z",
+   "result_received_at": "2026-12-06T00:23:35.252Z",
+   "system": "EasyOrders",
+   "tool": "easyorders_get",
+   "is_error": false,
+   "result_bytes": 6849,
+   "request": "GET products/82c7d9e7-db11-4506-9dcf-814b130a63af",
+   "status_code": 200,
+   "server_date_header": "Sun, 06 Dec 2026 00:23:35 GMT",
+   "returned_id": "82c7d9e7-db11-4506-9dcf-814b130a63af",
+   "body_canonical_sha256": "fe9260a3607235000e525d6cf64497ed4ac5a6a51fe7522c415b60df6f9a9fe5"
+  },
+  {
+   "call_sent_at": "2026-12-06T00:23:35.537Z",
+   "result_received_at": "2026-12-06T00:23:36.329Z",
+   "system": "EasyOrders",
+   "tool": "easyorders_get",
+   "is_error": false,
+   "result_bytes": 50663,
+   "request": "GET products/dca2eaaf-abe9-477f-b75f-b2c5e3b431d6",
+   "status_code": 200,
+   "server_date_header": "Sun, 06 Dec 2026 00:23:36 GMT",
+   "returned_id": "dca2eaaf-abe9-477f-b75f-b2c5e3b431d6",
+   "body_canonical_sha256": "bdefa72a2db19d9ffe25138cb4d61645ff93973ae6b9a46608406fde8eabff81"
+  },
+  {
+   "call_sent_at": "2026-12-06T00:23:37.433Z",
+   "result_received_at": "2026-12-06T00:23:45.205Z",
+   "system": "Shopify",
+   "tool": "graphql_query",
+   "is_error": false,
+   "result_bytes": 11597,
+   "request": "graphql_query",
+   "query_sha256": "1274fad9600a562ca8723eb8a95fb8da8eee4cc99e7bf55ad54c90b73c8bd639",
+   "variables": {
+    "id": "gid://shopify/Product/15526636650811"
+   },
+   "returned_nodes": [
+    {
+     "id": "gid://shopify/Product/15526636650811",
+     "node_canonical_sha256": "bc78c8079b968f9c312def83bd1592222fee8b7e1fff6ee251151c42c88a8f72"
+    }
+   ]
+  },
+  {
+   "call_sent_at": "2026-12-06T00:23:39.277Z",
+   "result_received_at": "2026-12-06T00:23:45.189Z",
+   "system": "Shopify",
+   "tool": "graphql_query",
+   "is_error": false,
+   "result_bytes": 9990,
+   "request": "graphql_query",
+   "query_sha256": "1274fad9600a562ca8723eb8a95fb8da8eee4cc99e7bf55ad54c90b73c8bd639",
+   "variables": {
+    "id": "gid://shopify/Product/15526632816955"
+   },
+   "returned_nodes": [
+    {
+     "id": "gid://shopify/Product/15526632816955",
+     "node_canonical_sha256": "71eb9c548e3c4fffe9b5f5a3df3f0ed4fe6c2a9a8af5a013b4c3d484dbf67ba3"
+    }
+   ]
+  },
+  {
+   "call_sent_at": "2026-12-06T00:23:41.121Z",
+   "result_received_at": "2026-12-06T00:23:45.195Z",
+   "system": "Shopify",
+   "tool": "graphql_query",
+   "is_error": false,
+   "result_bytes": 20344,
+   "request": "graphql_query",
+   "query_sha256": "1274fad9600a562ca8723eb8a95fb8da8eee4cc99e7bf55ad54c90b73c8bd639",
+   "variables": {
+    "id": "gid://shopify/Product/15526627213627"
+   },
+   "returned_nodes": [
+    {
+     "id": "gid://shopify/Product/15526627213627",
+     "node_canonical_sha256": "d137d2aafff6623f0dc8396873e756f138eedf096157d9e4f90795e144e800ea"
+    }
+   ]
+  },
+  {
+   "call_sent_at": "2026-12-06T00:23:42.910Z",
+   "result_received_at": "2026-12-06T00:23:45.160Z",
+   "system": "Shopify",
+   "tool": "graphql_query",
+   "is_error": false,
+   "result_bytes": 4264,
+   "request": "graphql_query",
+   "query_sha256": "1274fad9600a562ca8723eb8a95fb8da8eee4cc99e7bf55ad54c90b73c8bd639",
+   "variables": {
+    "id": "gid://shopify/Product/15526631407931"
+   },
+   "returned_nodes": [
+    {
+     "id": "gid://shopify/Product/15526631407931",
+     "node_canonical_sha256": "bd9bc6597cdc7484fce340d79a400ac1cf7fa8c6bd2df474a9c78c9a1dc39fe2"
+    }
+   ]
+  },
+  {
+   "call_sent_at": "2026-12-06T00:23:44.595Z",
+   "result_received_at": "2026-12-06T00:23:45.172Z",
+   "system": "Shopify",
+   "tool": "graphql_query",
+   "is_error": false,
+   "result_bytes": 11878,
+   "request": "graphql_query",
+   "query_sha256": "1274fad9600a562ca8723eb8a95fb8da8eee4cc99e7bf55ad54c90b73c8bd639",
+   "variables": {
+    "id": "gid://shopify/Product/15527423541563"
+   },
+   "returned_nodes": [
+    {
+     "id": "gid://shopify/Product/15527423541563",
+     "node_canonical_sha256": "5783005e7481129a510b3b1e3f08f2d16f1441a03848ac78eba4798d676d9092"
+    }
+   ]
+  }
+ ],
+ "shopify_queries": {
+  "312f42e6b5f39e83214a08a4e10eafc0a13e25521c0667efa534b09e1134e71a": "query Pilot($ids: [ID!]!) { nodes(ids: $ids) { ... on Product { id title handle status vendor productType tags publishedAt updatedAt totalInventory tracksInventory mediaCount { count } collections(first: 10) { nodes { title handle } } eo: metafield(namespace: \"migration\", key: \"easyorders_id\") { value } variants(first: 5) { nodes { id title sku barcode price compareAtPrice inventoryQuantity inventoryItem { tracked requiresShipping } } } descriptionHtml } } }",
+  "74b230b8105c61cfd8ea8abdae8400dd70da097515e8ee08ce7fbc98939b3fef": "query Pilot($ids: [ID!]!) { nodes(ids: $ids) { ... on Product { id title handle status vendor productType tags publishedAt updatedAt totalInventory tracksInventory mediaCount { count } collections(first: 10) { nodes { title handle } } eo: metafield(namespace: \"migration\", key: \"easyorders_id\") { value } variants(first: 5) { nodes { id title sku price compareAtPrice inventoryQuantity inventoryItem { tracked requiresShipping } } } descriptionHtml } } }",
+  "1274fad9600a562ca8723eb8a95fb8da8eee4cc99e7bf55ad54c90b73c8bd639": "query PilotOne($id: ID!) { node(id: $id) { ... on Product { id title handle status vendor productType tags publishedAt updatedAt totalInventory tracksInventory mediaCount { count } collections(first: 10) { nodes { title handle } } eo: metafield(namespace: \"migration\", key: \"easyorders_id\") { value } variants(first: 5) { nodes { id title sku price compareAtPrice inventoryQuantity inventoryItem { tracked requiresShipping } } } descriptionHtml } } }"
+ }
+}
